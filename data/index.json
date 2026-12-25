@@ -315,21 +315,6 @@
     "sprint_speed": 26.9
   },
   {
-    "id": 607208,
-    "name": "Trea Turner",
-    "team": "PHI",
-    "pa": 484,
-    "avg_exit_velo": 89.3,
-    "max_exit_velo": 111.7,
-    "barrel_pct": 4.4,
-    "hard_hit_pct": 42.1,
-    "xwoba": 0.321,
-    "xba": 0.27,
-    "k_pct": 17.0,
-    "bb_pct": 6.8,
-    "sprint_speed": 30.3
-  },
-  {
     "id": 691406,
     "name": "Junior Caminero",
     "team": "TB",
@@ -345,6 +330,21 @@
     "sprint_speed": 26.7
   },
   {
+    "id": 607208,
+    "name": "Trea Turner",
+    "team": "PHI",
+    "pa": 484,
+    "avg_exit_velo": 89.3,
+    "max_exit_velo": 111.7,
+    "barrel_pct": 4.4,
+    "hard_hit_pct": 42.1,
+    "xwoba": 0.321,
+    "xba": 0.27,
+    "k_pct": 17.0,
+    "bb_pct": 6.8,
+    "sprint_speed": 30.3
+  },
+  {
     "id": 669364,
     "name": "Xavier Edwards",
     "team": "MIA",
@@ -358,6 +358,21 @@
     "k_pct": 14.2,
     "bb_pct": 7.9,
     "sprint_speed": 28.3
+  },
+  {
+    "id": 670770,
+    "name": "TJ Friedl",
+    "team": "CIN",
+    "pa": 473,
+    "avg_exit_velo": 87.1,
+    "max_exit_velo": 107.6,
+    "barrel_pct": 1.9,
+    "hard_hit_pct": 32.1,
+    "xwoba": 0.3,
+    "xba": 0.227,
+    "k_pct": 17.0,
+    "bb_pct": 11.9,
+    "sprint_speed": 26.7
   },
   {
     "id": 521692,
@@ -388,21 +403,6 @@
     "k_pct": 22.2,
     "bb_pct": 9.3,
     "sprint_speed": 27.5
-  },
-  {
-    "id": 670770,
-    "name": "TJ Friedl",
-    "team": "CIN",
-    "pa": 473,
-    "avg_exit_velo": 87.1,
-    "max_exit_velo": 107.6,
-    "barrel_pct": 1.9,
-    "hard_hit_pct": 32.1,
-    "xwoba": 0.3,
-    "xba": 0.227,
-    "k_pct": 17.0,
-    "bb_pct": 11.9,
-    "sprint_speed": 26.7
   },
   {
     "id": 624413,
@@ -450,21 +450,6 @@
     "sprint_speed": 28.6
   },
   {
-    "id": 647304,
-    "name": "Josh Naylor",
-    "team": "SEA",
-    "pa": 465,
-    "avg_exit_velo": 89.2,
-    "max_exit_velo": 117.9,
-    "barrel_pct": 5.1,
-    "hard_hit_pct": 41.9,
-    "xwoba": 0.332,
-    "xba": 0.267,
-    "k_pct": 13.6,
-    "bb_pct": 7.9,
-    "sprint_speed": 24.4
-  },
-  {
     "id": 672640,
     "name": "Otto Lopez",
     "team": "MIA",
@@ -478,6 +463,21 @@
     "k_pct": 13.8,
     "bb_pct": 7.4,
     "sprint_speed": 28.5
+  },
+  {
+    "id": 647304,
+    "name": "Josh Naylor",
+    "team": "SEA",
+    "pa": 465,
+    "avg_exit_velo": 89.2,
+    "max_exit_velo": 117.9,
+    "barrel_pct": 5.1,
+    "hard_hit_pct": 41.9,
+    "xwoba": 0.332,
+    "xba": 0.267,
+    "k_pct": 13.6,
+    "bb_pct": 7.9,
+    "sprint_speed": 24.4
   },
   {
     "id": 682928,
@@ -510,21 +510,6 @@
     "sprint_speed": 28.9
   },
   {
-    "id": 680776,
-    "name": "Jarren Duran",
-    "team": "BOS",
-    "pa": 455,
-    "avg_exit_velo": 91.8,
-    "max_exit_velo": 117.7,
-    "barrel_pct": 6.3,
-    "hard_hit_pct": 46.8,
-    "xwoba": 0.326,
-    "xba": 0.248,
-    "k_pct": 24.4,
-    "bb_pct": 8.5,
-    "sprint_speed": 29.1
-  },
-  {
     "id": 641487,
     "name": "J.P. Crawford",
     "team": "SEA",
@@ -540,19 +525,19 @@
     "sprint_speed": 26.7
   },
   {
-    "id": 691718,
-    "name": "Pete Crow-Armstrong",
-    "team": "CHC",
-    "pa": 454,
-    "avg_exit_velo": 89.5,
-    "max_exit_velo": 113.2,
-    "barrel_pct": 9.1,
-    "hard_hit_pct": 41.6,
-    "xwoba": 0.321,
-    "xba": 0.242,
-    "k_pct": 24.7,
-    "bb_pct": 4.4,
-    "sprint_speed": 29.5
+    "id": 680776,
+    "name": "Jarren Duran",
+    "team": "BOS",
+    "pa": 455,
+    "avg_exit_velo": 91.8,
+    "max_exit_velo": 117.7,
+    "barrel_pct": 6.3,
+    "hard_hit_pct": 46.8,
+    "xwoba": 0.326,
+    "xba": 0.248,
+    "k_pct": 24.4,
+    "bb_pct": 8.5,
+    "sprint_speed": 29.1
   },
   {
     "id": 607043,
@@ -570,6 +555,21 @@
     "sprint_speed": 27.3
   },
   {
+    "id": 691718,
+    "name": "Pete Crow-Armstrong",
+    "team": "CHC",
+    "pa": 454,
+    "avg_exit_velo": 89.5,
+    "max_exit_velo": 113.2,
+    "barrel_pct": 9.1,
+    "hard_hit_pct": 41.6,
+    "xwoba": 0.321,
+    "xba": 0.242,
+    "k_pct": 24.7,
+    "bb_pct": 4.4,
+    "sprint_speed": 29.5
+  },
+  {
     "id": 621566,
     "name": "Matt Olson",
     "team": "ATL",
@@ -585,21 +585,6 @@
     "sprint_speed": 25.2
   },
   {
-    "id": 661388,
-    "name": "William Contreras",
-    "team": "MIL",
-    "pa": 452,
-    "avg_exit_velo": 91.1,
-    "max_exit_velo": 114.1,
-    "barrel_pct": 4.4,
-    "hard_hit_pct": 48.5,
-    "xwoba": 0.328,
-    "xba": 0.248,
-    "k_pct": 18.2,
-    "bb_pct": 12.5,
-    "sprint_speed": 26.2
-  },
-  {
     "id": 681624,
     "name": "Andy Pages",
     "team": "LAD",
@@ -613,6 +598,21 @@
     "k_pct": 21.5,
     "bb_pct": 4.3,
     "sprint_speed": 28.1
+  },
+  {
+    "id": 661388,
+    "name": "William Contreras",
+    "team": "MIL",
+    "pa": 452,
+    "avg_exit_velo": 91.1,
+    "max_exit_velo": 114.1,
+    "barrel_pct": 4.4,
+    "hard_hit_pct": 48.5,
+    "xwoba": 0.328,
+    "xba": 0.248,
+    "k_pct": 18.2,
+    "bb_pct": 12.5,
+    "sprint_speed": 26.2
   },
   {
     "id": 805779,
@@ -1275,21 +1275,6 @@
     "sprint_speed": 27.0
   },
   {
-    "id": 606466,
-    "name": "Ketel Marte",
-    "team": "AZ",
-    "pa": 400,
-    "avg_exit_velo": 90.8,
-    "max_exit_velo": 119.6,
-    "barrel_pct": 9.7,
-    "hard_hit_pct": 47.0,
-    "xwoba": 0.39,
-    "xba": 0.285,
-    "k_pct": 14.9,
-    "bb_pct": 11.5,
-    "sprint_speed": 26.6
-  },
-  {
     "id": 686797,
     "name": "Brooks Lee",
     "team": "MIN",
@@ -1305,19 +1290,19 @@
     "sprint_speed": 26.1
   },
   {
-    "id": 669701,
-    "name": "Josh Smith",
-    "team": "TEX",
-    "pa": 399,
-    "avg_exit_velo": 87.2,
-    "max_exit_velo": 108.2,
-    "barrel_pct": 3.6,
-    "hard_hit_pct": 31.1,
-    "xwoba": 0.31,
-    "xba": 0.247,
-    "k_pct": 17.8,
-    "bb_pct": 9.8,
-    "sprint_speed": 27.5
+    "id": 606466,
+    "name": "Ketel Marte",
+    "team": "AZ",
+    "pa": 400,
+    "avg_exit_velo": 90.8,
+    "max_exit_velo": 119.6,
+    "barrel_pct": 9.7,
+    "hard_hit_pct": 47.0,
+    "xwoba": 0.39,
+    "xba": 0.285,
+    "k_pct": 14.9,
+    "bb_pct": 11.5,
+    "sprint_speed": 26.6
   },
   {
     "id": 679529,
@@ -1335,19 +1320,34 @@
     "sprint_speed": 26.7
   },
   {
-    "id": 553993,
-    "name": "Eugenio Su\u00e1rez",
-    "team": "SEA",
+    "id": 669701,
+    "name": "Josh Smith",
+    "team": "TEX",
     "pa": 399,
-    "avg_exit_velo": 90.2,
-    "max_exit_velo": 113.8,
-    "barrel_pct": 8.7,
-    "hard_hit_pct": 47.6,
-    "xwoba": 0.32,
-    "xba": 0.211,
-    "k_pct": 30.2,
-    "bb_pct": 7.1,
-    "sprint_speed": 26.4
+    "avg_exit_velo": 87.2,
+    "max_exit_velo": 108.2,
+    "barrel_pct": 3.6,
+    "hard_hit_pct": 31.1,
+    "xwoba": 0.31,
+    "xba": 0.247,
+    "k_pct": 17.8,
+    "bb_pct": 9.8,
+    "sprint_speed": 27.5
+  },
+  {
+    "id": 683011,
+    "name": "Anthony Volpe",
+    "team": "NYY",
+    "pa": 399,
+    "avg_exit_velo": 89.3,
+    "max_exit_velo": 110.5,
+    "barrel_pct": 7.0,
+    "hard_hit_pct": 41.9,
+    "xwoba": 0.301,
+    "xba": 0.223,
+    "k_pct": 26.7,
+    "bb_pct": 6.9,
+    "sprint_speed": 28.3
   },
   {
     "id": 680977,
@@ -1365,19 +1365,19 @@
     "sprint_speed": 26.6
   },
   {
-    "id": 683011,
-    "name": "Anthony Volpe",
-    "team": "NYY",
+    "id": 553993,
+    "name": "Eugenio Su\u00e1rez",
+    "team": "SEA",
     "pa": 399,
-    "avg_exit_velo": 89.3,
-    "max_exit_velo": 110.5,
-    "barrel_pct": 7.0,
-    "hard_hit_pct": 41.9,
-    "xwoba": 0.301,
-    "xba": 0.223,
-    "k_pct": 26.7,
-    "bb_pct": 6.9,
-    "sprint_speed": 28.3
+    "avg_exit_velo": 90.2,
+    "max_exit_velo": 113.8,
+    "barrel_pct": 8.7,
+    "hard_hit_pct": 47.6,
+    "xwoba": 0.32,
+    "xba": 0.211,
+    "k_pct": 30.2,
+    "bb_pct": 7.1,
+    "sprint_speed": 26.4
   },
   {
     "id": 672386,
@@ -1485,21 +1485,6 @@
     "sprint_speed": 26.9
   },
   {
-    "id": 502671,
-    "name": "Paul Goldschmidt",
-    "team": "NYY",
-    "pa": 391,
-    "avg_exit_velo": 90.4,
-    "max_exit_velo": 111.2,
-    "barrel_pct": 5.8,
-    "hard_hit_pct": 43.7,
-    "xwoba": 0.329,
-    "xba": 0.266,
-    "k_pct": 18.5,
-    "bb_pct": 6.8,
-    "sprint_speed": 26.1
-  },
-  {
     "id": 543807,
     "name": "George Springer",
     "team": "TOR",
@@ -1513,6 +1498,21 @@
     "k_pct": 19.4,
     "bb_pct": 11.2,
     "sprint_speed": 28.0
+  },
+  {
+    "id": 502671,
+    "name": "Paul Goldschmidt",
+    "team": "NYY",
+    "pa": 391,
+    "avg_exit_velo": 90.4,
+    "max_exit_velo": 111.2,
+    "barrel_pct": 5.8,
+    "hard_hit_pct": 43.7,
+    "xwoba": 0.329,
+    "xba": 0.266,
+    "k_pct": 18.5,
+    "bb_pct": 6.8,
+    "sprint_speed": 26.1
   },
   {
     "id": 696100,
@@ -1605,21 +1605,6 @@
     "sprint_speed": 26.1
   },
   {
-    "id": 663993,
-    "name": "Nathaniel Lowe",
-    "team": "BOS",
-    "pa": 386,
-    "avg_exit_velo": 89.0,
-    "max_exit_velo": 111.7,
-    "barrel_pct": 4.4,
-    "hard_hit_pct": 41.5,
-    "xwoba": 0.303,
-    "xba": 0.229,
-    "k_pct": 26.0,
-    "bb_pct": 10.1,
-    "sprint_speed": 26.2
-  },
-  {
     "id": 543760,
     "name": "Marcus Semien",
     "team": "TEX",
@@ -1635,19 +1620,34 @@
     "sprint_speed": 28.5
   },
   {
-    "id": 605137,
-    "name": "Josh Bell",
-    "team": "WSH",
+    "id": 663993,
+    "name": "Nathaniel Lowe",
+    "team": "BOS",
+    "pa": 386,
+    "avg_exit_velo": 89.0,
+    "max_exit_velo": 111.7,
+    "barrel_pct": 4.4,
+    "hard_hit_pct": 41.5,
+    "xwoba": 0.303,
+    "xba": 0.229,
+    "k_pct": 26.0,
+    "bb_pct": 10.1,
+    "sprint_speed": 26.2
+  },
+  {
+    "id": 547180,
+    "name": "Bryce Harper",
+    "team": "PHI",
     "pa": 383,
-    "avg_exit_velo": 90.4,
-    "max_exit_velo": 114.1,
-    "barrel_pct": 8.6,
-    "hard_hit_pct": 47.0,
-    "xwoba": 0.359,
-    "xba": 0.256,
-    "k_pct": 16.5,
-    "bb_pct": 10.7,
-    "sprint_speed": 25.2
+    "avg_exit_velo": 91.3,
+    "max_exit_velo": 113.8,
+    "barrel_pct": 8.1,
+    "hard_hit_pct": 47.5,
+    "xwoba": 0.368,
+    "xba": 0.268,
+    "k_pct": 20.7,
+    "bb_pct": 12.2,
+    "sprint_speed": 27.0
   },
   {
     "id": 669127,
@@ -1665,19 +1665,19 @@
     "sprint_speed": 28.6
   },
   {
-    "id": 547180,
-    "name": "Bryce Harper",
-    "team": "PHI",
+    "id": 605137,
+    "name": "Josh Bell",
+    "team": "WSH",
     "pa": 383,
-    "avg_exit_velo": 91.3,
-    "max_exit_velo": 113.8,
-    "barrel_pct": 8.1,
-    "hard_hit_pct": 47.5,
-    "xwoba": 0.368,
-    "xba": 0.268,
-    "k_pct": 20.7,
-    "bb_pct": 12.2,
-    "sprint_speed": 27.0
+    "avg_exit_velo": 90.4,
+    "max_exit_velo": 114.1,
+    "barrel_pct": 8.6,
+    "hard_hit_pct": 47.0,
+    "xwoba": 0.359,
+    "xba": 0.256,
+    "k_pct": 16.5,
+    "bb_pct": 10.7,
+    "sprint_speed": 25.2
   },
   {
     "id": 668715,
@@ -1770,19 +1770,19 @@
     "sprint_speed": 27.0
   },
   {
-    "id": 592663,
-    "name": "J.T. Realmuto",
-    "team": "PHI",
+    "id": 666176,
+    "name": "Jo Adell",
+    "team": "LAA",
     "pa": 376,
-    "avg_exit_velo": 90.0,
-    "max_exit_velo": 110.4,
-    "barrel_pct": 6.0,
-    "hard_hit_pct": 45.5,
-    "xwoba": 0.316,
-    "xba": 0.253,
-    "k_pct": 23.3,
-    "bb_pct": 6.2,
-    "sprint_speed": 28.4
+    "avg_exit_velo": 91.7,
+    "max_exit_velo": 115.7,
+    "barrel_pct": 11.3,
+    "hard_hit_pct": 50.0,
+    "xwoba": 0.365,
+    "xba": 0.26,
+    "k_pct": 26.4,
+    "bb_pct": 5.8,
+    "sprint_speed": 27.9
   },
   {
     "id": 802415,
@@ -1815,19 +1815,19 @@
     "sprint_speed": 26.9
   },
   {
-    "id": 666176,
-    "name": "Jo Adell",
-    "team": "LAA",
+    "id": 592663,
+    "name": "J.T. Realmuto",
+    "team": "PHI",
     "pa": 376,
-    "avg_exit_velo": 91.7,
-    "max_exit_velo": 115.7,
-    "barrel_pct": 11.3,
-    "hard_hit_pct": 50.0,
-    "xwoba": 0.365,
-    "xba": 0.26,
-    "k_pct": 26.4,
-    "bb_pct": 5.8,
-    "sprint_speed": 27.9
+    "avg_exit_velo": 90.0,
+    "max_exit_velo": 110.4,
+    "barrel_pct": 6.0,
+    "hard_hit_pct": 45.5,
+    "xwoba": 0.316,
+    "xba": 0.253,
+    "k_pct": 23.3,
+    "bb_pct": 6.2,
+    "sprint_speed": 28.4
   },
   {
     "id": 686668,
@@ -2160,21 +2160,6 @@
     "sprint_speed": 26.6
   },
   {
-    "id": 694671,
-    "name": "Wyatt Langford",
-    "team": "TEX",
-    "pa": 343,
-    "avg_exit_velo": 91.4,
-    "max_exit_velo": 113.1,
-    "barrel_pct": 8.4,
-    "hard_hit_pct": 48.4,
-    "xwoba": 0.346,
-    "xba": 0.239,
-    "k_pct": 26.4,
-    "bb_pct": 12.9,
-    "sprint_speed": 28.9
-  },
-  {
     "id": 660821,
     "name": "Jes\u00fas S\u00e1nchez",
     "team": "HOU",
@@ -2188,6 +2173,21 @@
     "k_pct": 22.1,
     "bb_pct": 8.5,
     "sprint_speed": 27.0
+  },
+  {
+    "id": 694671,
+    "name": "Wyatt Langford",
+    "team": "TEX",
+    "pa": 343,
+    "avg_exit_velo": 91.4,
+    "max_exit_velo": 113.1,
+    "barrel_pct": 8.4,
+    "hard_hit_pct": 48.4,
+    "xwoba": 0.346,
+    "xba": 0.239,
+    "k_pct": 26.4,
+    "bb_pct": 12.9,
+    "sprint_speed": 28.9
   },
   {
     "id": 663968,
@@ -2235,21 +2235,6 @@
     "sprint_speed": 25.4
   },
   {
-    "id": 664770,
-    "name": "Nathan Lukes",
-    "team": "TOR",
-    "pa": 338,
-    "avg_exit_velo": 87.9,
-    "max_exit_velo": 107.7,
-    "barrel_pct": 3.7,
-    "hard_hit_pct": 37.0,
-    "xwoba": 0.315,
-    "xba": 0.259,
-    "k_pct": 13.8,
-    "bb_pct": 8.5,
-    "sprint_speed": 27.3
-  },
-  {
     "id": 701538,
     "name": "Jackson Merrill",
     "team": "SD",
@@ -2263,6 +2248,21 @@
     "k_pct": 22.2,
     "bb_pct": 6.9,
     "sprint_speed": 28.5
+  },
+  {
+    "id": 664770,
+    "name": "Nathan Lukes",
+    "team": "TOR",
+    "pa": 338,
+    "avg_exit_velo": 87.9,
+    "max_exit_velo": 107.7,
+    "barrel_pct": 3.7,
+    "hard_hit_pct": 37.0,
+    "xwoba": 0.315,
+    "xba": 0.259,
+    "k_pct": 13.8,
+    "bb_pct": 8.5,
+    "sprint_speed": 27.3
   },
   {
     "id": 686948,
@@ -2295,21 +2295,6 @@
     "sprint_speed": 24.5
   },
   {
-    "id": 666158,
-    "name": "Gavin Lux",
-    "team": "CIN",
-    "pa": 333,
-    "avg_exit_velo": 88.3,
-    "max_exit_velo": 106.4,
-    "barrel_pct": 2.4,
-    "hard_hit_pct": 36.9,
-    "xwoba": 0.299,
-    "xba": 0.243,
-    "k_pct": 22.6,
-    "bb_pct": 11.0,
-    "sprint_speed": 27.9
-  },
-  {
     "id": 683734,
     "name": "Andrew Vaughn",
     "team": "MIL",
@@ -2325,19 +2310,19 @@
     "sprint_speed": 26.0
   },
   {
-    "id": 671289,
-    "name": "Tyler Freeman",
-    "team": "COL",
-    "pa": 332,
-    "avg_exit_velo": 90.1,
-    "max_exit_velo": 109.6,
-    "barrel_pct": 1.6,
-    "hard_hit_pct": 40.4,
-    "xwoba": 0.325,
-    "xba": 0.278,
-    "k_pct": 11.9,
-    "bb_pct": 7.9,
-    "sprint_speed": 28.5
+    "id": 666158,
+    "name": "Gavin Lux",
+    "team": "CIN",
+    "pa": 333,
+    "avg_exit_velo": 88.3,
+    "max_exit_velo": 106.4,
+    "barrel_pct": 2.4,
+    "hard_hit_pct": 36.9,
+    "xwoba": 0.299,
+    "xba": 0.243,
+    "k_pct": 22.6,
+    "bb_pct": 11.0,
+    "sprint_speed": 27.9
   },
   {
     "id": 656305,
@@ -2355,6 +2340,21 @@
     "sprint_speed": 28.1
   },
   {
+    "id": 671289,
+    "name": "Tyler Freeman",
+    "team": "COL",
+    "pa": 332,
+    "avg_exit_velo": 90.1,
+    "max_exit_velo": 109.6,
+    "barrel_pct": 1.6,
+    "hard_hit_pct": 40.4,
+    "xwoba": 0.325,
+    "xba": 0.278,
+    "k_pct": 11.9,
+    "bb_pct": 7.9,
+    "sprint_speed": 28.5
+  },
+  {
     "id": 643289,
     "name": "Mauricio Dub\u00f3n",
     "team": "HOU",
@@ -2370,21 +2370,6 @@
     "sprint_speed": 28.0
   },
   {
-    "id": 596146,
-    "name": "Max Kepler",
-    "team": "PHI",
-    "pa": 329,
-    "avg_exit_velo": 90.8,
-    "max_exit_velo": 111.8,
-    "barrel_pct": 8.0,
-    "hard_hit_pct": 44.7,
-    "xwoba": 0.332,
-    "xba": 0.243,
-    "k_pct": 19.4,
-    "bb_pct": 10.4,
-    "sprint_speed": 27.0
-  },
-  {
     "id": 681481,
     "name": "Kerry Carpenter",
     "team": "DET",
@@ -2398,6 +2383,21 @@
     "k_pct": 23.3,
     "bb_pct": 5.0,
     "sprint_speed": 27.1
+  },
+  {
+    "id": 596146,
+    "name": "Max Kepler",
+    "team": "PHI",
+    "pa": 329,
+    "avg_exit_velo": 90.8,
+    "max_exit_velo": 111.8,
+    "barrel_pct": 8.0,
+    "hard_hit_pct": 44.7,
+    "xwoba": 0.332,
+    "xba": 0.243,
+    "k_pct": 19.4,
+    "bb_pct": 10.4,
+    "sprint_speed": 27.0
   },
   {
     "id": 467793,
@@ -2535,21 +2535,6 @@
     "sprint_speed": 27.6
   },
   {
-    "id": 680777,
-    "name": "Ryan Jeffers",
-    "team": "MIN",
-    "pa": 316,
-    "avg_exit_velo": 89.3,
-    "max_exit_velo": 111.0,
-    "barrel_pct": 4.3,
-    "hard_hit_pct": 42.1,
-    "xwoba": 0.323,
-    "xba": 0.243,
-    "k_pct": 19.6,
-    "bb_pct": 10.8,
-    "sprint_speed": 25.9
-  },
-  {
     "id": 690993,
     "name": "Colt Keith",
     "team": "DET",
@@ -2563,6 +2548,21 @@
     "k_pct": 22.1,
     "bb_pct": 10.1,
     "sprint_speed": 28.0
+  },
+  {
+    "id": 680777,
+    "name": "Ryan Jeffers",
+    "team": "MIN",
+    "pa": 316,
+    "avg_exit_velo": 89.3,
+    "max_exit_velo": 111.0,
+    "barrel_pct": 4.3,
+    "hard_hit_pct": 42.1,
+    "xwoba": 0.323,
+    "xba": 0.243,
+    "k_pct": 19.6,
+    "bb_pct": 10.8,
+    "sprint_speed": 25.9
   },
   {
     "id": 664056,
@@ -2595,21 +2595,6 @@
     "sprint_speed": 26.0
   },
   {
-    "id": 693304,
-    "name": "Nick Gonzales",
-    "team": "PIT",
-    "pa": 312,
-    "avg_exit_velo": 88.8,
-    "max_exit_velo": 109.9,
-    "barrel_pct": 3.4,
-    "hard_hit_pct": 38.8,
-    "xwoba": 0.291,
-    "xba": 0.254,
-    "k_pct": 17.9,
-    "bb_pct": 5.1,
-    "sprint_speed": 28.9
-  },
-  {
     "id": 641680,
     "name": "Jonah Heim",
     "team": "TEX",
@@ -2623,6 +2608,21 @@
     "k_pct": 20.3,
     "bb_pct": 7.4,
     "sprint_speed": 25.2
+  },
+  {
+    "id": 693304,
+    "name": "Nick Gonzales",
+    "team": "PIT",
+    "pa": 312,
+    "avg_exit_velo": 88.8,
+    "max_exit_velo": 109.9,
+    "barrel_pct": 3.4,
+    "hard_hit_pct": 38.8,
+    "xwoba": 0.291,
+    "xba": 0.254,
+    "k_pct": 17.9,
+    "bb_pct": 5.1,
+    "sprint_speed": 28.9
   },
   {
     "id": 595879,
@@ -2700,21 +2700,6 @@
     "sprint_speed": 25.6
   },
   {
-    "id": 807713,
-    "name": "Matt Shaw",
-    "team": "CHC",
-    "pa": 303,
-    "avg_exit_velo": 84.9,
-    "max_exit_velo": 109.2,
-    "barrel_pct": 4.8,
-    "hard_hit_pct": 29.4,
-    "xwoba": 0.302,
-    "xba": 0.237,
-    "k_pct": 22.0,
-    "bb_pct": 9.3,
-    "sprint_speed": 29.0
-  },
-  {
     "id": 502054,
     "name": "Tommy Pham",
     "team": "PIT",
@@ -2728,6 +2713,21 @@
     "k_pct": 20.9,
     "bb_pct": 11.1,
     "sprint_speed": 27.2
+  },
+  {
+    "id": 807713,
+    "name": "Matt Shaw",
+    "team": "CHC",
+    "pa": 303,
+    "avg_exit_velo": 84.9,
+    "max_exit_velo": 109.2,
+    "barrel_pct": 4.8,
+    "hard_hit_pct": 29.4,
+    "xwoba": 0.302,
+    "xba": 0.237,
+    "k_pct": 22.0,
+    "bb_pct": 9.3,
+    "sprint_speed": 29.0
   },
   {
     "id": 665833,
@@ -2745,21 +2745,6 @@
     "sprint_speed": 29.2
   },
   {
-    "id": 687363,
-    "name": "Victor Scott II",
-    "team": "STL",
-    "pa": 300,
-    "avg_exit_velo": 86.1,
-    "max_exit_velo": 106.7,
-    "barrel_pct": 2.4,
-    "hard_hit_pct": 26.0,
-    "xwoba": 0.287,
-    "xba": 0.225,
-    "k_pct": 24.0,
-    "bb_pct": 9.1,
-    "sprint_speed": 30.2
-  },
-  {
     "id": 624424,
     "name": "Michael Conforto",
     "team": "LAD",
@@ -2773,6 +2758,21 @@
     "k_pct": 24.9,
     "bb_pct": 11.5,
     "sprint_speed": 26.0
+  },
+  {
+    "id": 687363,
+    "name": "Victor Scott II",
+    "team": "STL",
+    "pa": 300,
+    "avg_exit_velo": 86.1,
+    "max_exit_velo": 106.7,
+    "barrel_pct": 2.4,
+    "hard_hit_pct": 26.0,
+    "xwoba": 0.287,
+    "xba": 0.225,
+    "k_pct": 24.0,
+    "bb_pct": 9.1,
+    "sprint_speed": 30.2
   },
   {
     "id": 668904,
@@ -2790,21 +2790,6 @@
     "sprint_speed": 26.8
   },
   {
-    "id": 700337,
-    "name": "Edgar Quero",
-    "team": "CWS",
-    "pa": 296,
-    "avg_exit_velo": 90.4,
-    "max_exit_velo": 109.8,
-    "barrel_pct": 2.7,
-    "hard_hit_pct": 46.3,
-    "xwoba": 0.29,
-    "xba": 0.236,
-    "k_pct": 17.6,
-    "bb_pct": 7.9,
-    "sprint_speed": 24.9
-  },
-  {
     "id": 665966,
     "name": "Carlos Narv\u00e1ez",
     "team": "BOS",
@@ -2818,6 +2803,21 @@
     "k_pct": 25.2,
     "bb_pct": 9.0,
     "sprint_speed": 25.6
+  },
+  {
+    "id": 700337,
+    "name": "Edgar Quero",
+    "team": "CWS",
+    "pa": 296,
+    "avg_exit_velo": 90.4,
+    "max_exit_velo": 109.8,
+    "barrel_pct": 2.7,
+    "hard_hit_pct": 46.3,
+    "xwoba": 0.29,
+    "xba": 0.236,
+    "k_pct": 17.6,
+    "bb_pct": 7.9,
+    "sprint_speed": 24.9
   },
   {
     "id": 608369,
@@ -2955,21 +2955,6 @@
     "sprint_speed": 27.0
   },
   {
-    "id": 672275,
-    "name": "Patrick Bailey",
-    "team": "SF",
-    "pa": 286,
-    "avg_exit_velo": 88.2,
-    "max_exit_velo": 109.8,
-    "barrel_pct": 3.5,
-    "hard_hit_pct": 36.4,
-    "xwoba": 0.264,
-    "xba": 0.21,
-    "k_pct": 29.4,
-    "bb_pct": 6.6,
-    "sprint_speed": 25.7
-  },
-  {
     "id": 681351,
     "name": "Logan O'Hoppe",
     "team": "LAA",
@@ -2983,6 +2968,21 @@
     "k_pct": 30.8,
     "bb_pct": 5.3,
     "sprint_speed": 27.3
+  },
+  {
+    "id": 672275,
+    "name": "Patrick Bailey",
+    "team": "SF",
+    "pa": 286,
+    "avg_exit_velo": 88.2,
+    "max_exit_velo": 109.8,
+    "barrel_pct": 3.5,
+    "hard_hit_pct": 36.4,
+    "xwoba": 0.264,
+    "xba": 0.21,
+    "k_pct": 29.4,
+    "bb_pct": 6.6,
+    "sprint_speed": 25.7
   },
   {
     "id": 686555,
@@ -3135,21 +3135,6 @@
     "sprint_speed": 27.3
   },
   {
-    "id": 677587,
-    "name": "Brayan Rocchio",
-    "team": "CLE",
-    "pa": 276,
-    "avg_exit_velo": 88.0,
-    "max_exit_velo": 109.6,
-    "barrel_pct": 2.3,
-    "hard_hit_pct": 35.5,
-    "xwoba": 0.295,
-    "xba": 0.246,
-    "k_pct": 20.4,
-    "bb_pct": 5.6,
-    "sprint_speed": 27.0
-  },
-  {
     "id": 677800,
     "name": "Wilyer Abreu",
     "team": "BOS",
@@ -3163,6 +3148,21 @@
     "k_pct": 24.6,
     "bb_pct": 9.5,
     "sprint_speed": 27.6
+  },
+  {
+    "id": 677587,
+    "name": "Brayan Rocchio",
+    "team": "CLE",
+    "pa": 276,
+    "avg_exit_velo": 88.0,
+    "max_exit_velo": 109.6,
+    "barrel_pct": 2.3,
+    "hard_hit_pct": 35.5,
+    "xwoba": 0.295,
+    "xba": 0.246,
+    "k_pct": 20.4,
+    "bb_pct": 5.6,
+    "sprint_speed": 27.0
   },
   {
     "id": 669016,
@@ -3195,21 +3195,6 @@
     "sprint_speed": 27.0
   },
   {
-    "id": 673357,
-    "name": "Luis Robert Jr.",
-    "team": "CWS",
-    "pa": 274,
-    "avg_exit_velo": 89.4,
-    "max_exit_velo": 115.8,
-    "barrel_pct": 6.5,
-    "hard_hit_pct": 41.6,
-    "xwoba": 0.321,
-    "xba": 0.246,
-    "k_pct": 26.0,
-    "bb_pct": 9.3,
-    "sprint_speed": 29.0
-  },
-  {
     "id": 602104,
     "name": "Ram\u00f3n Ur\u00edas",
     "team": "HOU",
@@ -3238,6 +3223,21 @@
     "k_pct": 14.5,
     "bb_pct": 5.2,
     "sprint_speed": 26.9
+  },
+  {
+    "id": 673357,
+    "name": "Luis Robert Jr.",
+    "team": "CWS",
+    "pa": 274,
+    "avg_exit_velo": 89.4,
+    "max_exit_velo": 115.8,
+    "barrel_pct": 6.5,
+    "hard_hit_pct": 41.6,
+    "xwoba": 0.321,
+    "xba": 0.246,
+    "k_pct": 26.0,
+    "bb_pct": 9.3,
+    "sprint_speed": 29.0
   },
   {
     "id": 701762,
@@ -3285,21 +3285,6 @@
     "sprint_speed": 27.6
   },
   {
-    "id": 696285,
-    "name": "Jacob Young",
-    "team": "WSH",
-    "pa": 269,
-    "avg_exit_velo": 87.6,
-    "max_exit_velo": 107.0,
-    "barrel_pct": 1.4,
-    "hard_hit_pct": 34.2,
-    "xwoba": 0.297,
-    "xba": 0.262,
-    "k_pct": 17.9,
-    "bb_pct": 7.4,
-    "sprint_speed": 29.3
-  },
-  {
     "id": 695734,
     "name": "Daylen Lile",
     "team": "WSH",
@@ -3313,6 +3298,21 @@
     "k_pct": 16.0,
     "bb_pct": 6.0,
     "sprint_speed": 29.1
+  },
+  {
+    "id": 696285,
+    "name": "Jacob Young",
+    "team": "WSH",
+    "pa": 269,
+    "avg_exit_velo": 87.6,
+    "max_exit_velo": 107.0,
+    "barrel_pct": 1.4,
+    "hard_hit_pct": 34.2,
+    "xwoba": 0.297,
+    "xba": 0.262,
+    "k_pct": 17.9,
+    "bb_pct": 7.4,
+    "sprint_speed": 29.3
   },
   {
     "id": 666310,
@@ -3345,21 +3345,6 @@
     "sprint_speed": 27.1
   },
   {
-    "id": 668939,
-    "name": "Adley Rutschman",
-    "team": "BAL",
-    "pa": 267,
-    "avg_exit_velo": 89.4,
-    "max_exit_velo": 111.3,
-    "barrel_pct": 5.5,
-    "hard_hit_pct": 38.6,
-    "xwoba": 0.325,
-    "xba": 0.241,
-    "k_pct": 15.6,
-    "bb_pct": 11.0,
-    "sprint_speed": 26.7
-  },
-  {
     "id": 665926,
     "name": "Andr\u00e9s Gim\u00e9nez",
     "team": "TOR",
@@ -3375,19 +3360,19 @@
     "sprint_speed": 28.0
   },
   {
-    "id": 666018,
-    "name": "Jonathan Aranda",
-    "team": "TB",
-    "pa": 266,
-    "avg_exit_velo": 93.0,
-    "max_exit_velo": 111.4,
-    "barrel_pct": 8.1,
-    "hard_hit_pct": 54.5,
-    "xwoba": 0.382,
-    "xba": 0.291,
-    "k_pct": 25.4,
-    "bb_pct": 9.7,
-    "sprint_speed": 25.9
+    "id": 668939,
+    "name": "Adley Rutschman",
+    "team": "BAL",
+    "pa": 267,
+    "avg_exit_velo": 89.4,
+    "max_exit_velo": 111.3,
+    "barrel_pct": 5.5,
+    "hard_hit_pct": 38.6,
+    "xwoba": 0.325,
+    "xba": 0.241,
+    "k_pct": 15.6,
+    "bb_pct": 11.0,
+    "sprint_speed": 26.7
   },
   {
     "id": 669394,
@@ -3403,6 +3388,21 @@
     "k_pct": 24.7,
     "bb_pct": 3.2,
     "sprint_speed": 27.9
+  },
+  {
+    "id": 666018,
+    "name": "Jonathan Aranda",
+    "team": "TB",
+    "pa": 266,
+    "avg_exit_velo": 93.0,
+    "max_exit_velo": 111.4,
+    "barrel_pct": 8.1,
+    "hard_hit_pct": 54.5,
+    "xwoba": 0.382,
+    "xba": 0.291,
+    "k_pct": 25.4,
+    "bb_pct": 9.7,
+    "sprint_speed": 25.9
   },
   {
     "id": 682177,
@@ -3465,6 +3465,21 @@
     "sprint_speed": 25.6
   },
   {
+    "id": 595777,
+    "name": "Jurickson Profar",
+    "team": "ATL",
+    "pa": 259,
+    "avg_exit_velo": 89.0,
+    "max_exit_velo": 109.1,
+    "barrel_pct": 5.1,
+    "hard_hit_pct": 40.3,
+    "xwoba": 0.325,
+    "xba": 0.231,
+    "k_pct": 15.9,
+    "bb_pct": 12.9,
+    "sprint_speed": 26.3
+  },
+  {
     "id": 669707,
     "name": "Jared Triolo",
     "team": "PIT",
@@ -3495,19 +3510,19 @@
     "sprint_speed": 27.9
   },
   {
-    "id": 595777,
-    "name": "Jurickson Profar",
-    "team": "ATL",
-    "pa": 259,
-    "avg_exit_velo": 89.0,
-    "max_exit_velo": 109.1,
-    "barrel_pct": 5.1,
-    "hard_hit_pct": 40.3,
-    "xwoba": 0.325,
-    "xba": 0.231,
-    "k_pct": 15.9,
-    "bb_pct": 12.9,
-    "sprint_speed": 26.3
+    "id": 682622,
+    "name": "Noelvi Marte",
+    "team": "CIN",
+    "pa": 256,
+    "avg_exit_velo": 88.5,
+    "max_exit_velo": 116.7,
+    "barrel_pct": 6.4,
+    "hard_hit_pct": 36.3,
+    "xwoba": 0.304,
+    "xba": 0.245,
+    "k_pct": 23.9,
+    "bb_pct": 4.7,
+    "sprint_speed": 29.0
   },
   {
     "id": 578428,
@@ -3523,21 +3538,6 @@
     "k_pct": 16.2,
     "bb_pct": 7.0,
     "sprint_speed": 27.8
-  },
-  {
-    "id": 682622,
-    "name": "Noelvi Marte",
-    "team": "CIN",
-    "pa": 256,
-    "avg_exit_velo": 88.5,
-    "max_exit_velo": 116.7,
-    "barrel_pct": 6.4,
-    "hard_hit_pct": 36.3,
-    "xwoba": 0.304,
-    "xba": 0.245,
-    "k_pct": 23.9,
-    "bb_pct": 4.7,
-    "sprint_speed": 29.0
   },
   {
     "id": 643565,
@@ -3645,21 +3645,6 @@
     "sprint_speed": 27.6
   },
   {
-    "id": 621438,
-    "name": "Tyrone Taylor",
-    "team": "NYM",
-    "pa": 239,
-    "avg_exit_velo": 86.5,
-    "max_exit_velo": 109.5,
-    "barrel_pct": 2.6,
-    "hard_hit_pct": 35.1,
-    "xwoba": 0.298,
-    "xba": 0.257,
-    "k_pct": 22.3,
-    "bb_pct": 4.7,
-    "sprint_speed": 29.3
-  },
-  {
     "id": 663853,
     "name": "Romy Gonzalez",
     "team": "BOS",
@@ -3673,6 +3658,21 @@
     "k_pct": 24.0,
     "bb_pct": 5.1,
     "sprint_speed": 28.3
+  },
+  {
+    "id": 621438,
+    "name": "Tyrone Taylor",
+    "team": "NYM",
+    "pa": 239,
+    "avg_exit_velo": 86.5,
+    "max_exit_velo": 109.5,
+    "barrel_pct": 2.6,
+    "hard_hit_pct": 35.1,
+    "xwoba": 0.298,
+    "xba": 0.257,
+    "k_pct": 22.3,
+    "bb_pct": 4.7,
+    "sprint_speed": 29.3
   },
   {
     "id": 691023,
@@ -3840,19 +3840,19 @@
     "sprint_speed": 27.8
   },
   {
-    "id": 681393,
-    "name": "Connor Norby",
-    "team": "MIA",
+    "id": 670242,
+    "name": "Matt Wallner",
+    "team": "MIN",
     "pa": 224,
-    "avg_exit_velo": 88.3,
-    "max_exit_velo": 109.0,
-    "barrel_pct": 6.2,
-    "hard_hit_pct": 37.1,
-    "xwoba": 0.307,
-    "xba": 0.241,
-    "k_pct": 26.7,
-    "bb_pct": 5.3,
-    "sprint_speed": 28.8
+    "avg_exit_velo": 91.0,
+    "max_exit_velo": 113.8,
+    "barrel_pct": 7.9,
+    "hard_hit_pct": 45.5,
+    "xwoba": 0.325,
+    "xba": 0.202,
+    "k_pct": 29.1,
+    "bb_pct": 11.7,
+    "sprint_speed": 26.8
   },
   {
     "id": 686681,
@@ -3870,34 +3870,19 @@
     "sprint_speed": 26.0
   },
   {
-    "id": 670242,
-    "name": "Matt Wallner",
-    "team": "MIN",
+    "id": 681393,
+    "name": "Connor Norby",
+    "team": "MIA",
     "pa": 224,
-    "avg_exit_velo": 91.0,
-    "max_exit_velo": 113.8,
-    "barrel_pct": 7.9,
-    "hard_hit_pct": 45.5,
-    "xwoba": 0.325,
-    "xba": 0.202,
-    "k_pct": 29.1,
-    "bb_pct": 11.7,
-    "sprint_speed": 26.8
-  },
-  {
-    "id": 676609,
-    "name": "Jos\u00e9 Caballero",
-    "team": "NYY",
-    "pa": 222,
-    "avg_exit_velo": 86.0,
-    "max_exit_velo": 114.4,
-    "barrel_pct": 3.5,
-    "hard_hit_pct": 30.6,
-    "xwoba": 0.296,
-    "xba": 0.218,
-    "k_pct": 26.4,
-    "bb_pct": 12.5,
-    "sprint_speed": 28.3
+    "avg_exit_velo": 88.3,
+    "max_exit_velo": 109.0,
+    "barrel_pct": 6.2,
+    "hard_hit_pct": 37.1,
+    "xwoba": 0.307,
+    "xba": 0.241,
+    "k_pct": 26.7,
+    "bb_pct": 5.3,
+    "sprint_speed": 28.8
   },
   {
     "id": 647351,
@@ -3913,6 +3898,21 @@
     "k_pct": 14.8,
     "bb_pct": 4.9,
     "sprint_speed": 27.9
+  },
+  {
+    "id": 676609,
+    "name": "Jos\u00e9 Caballero",
+    "team": "NYY",
+    "pa": 222,
+    "avg_exit_velo": 86.0,
+    "max_exit_velo": 114.4,
+    "barrel_pct": 3.5,
+    "hard_hit_pct": 30.6,
+    "xwoba": 0.296,
+    "xba": 0.218,
+    "k_pct": 26.4,
+    "bb_pct": 12.5,
+    "sprint_speed": 28.3
   },
   {
     "id": 670764,
@@ -4410,21 +4410,6 @@
     "sprint_speed": 26.0
   },
   {
-    "id": 662139,
-    "name": "Daulton Varsho",
-    "team": "TOR",
-    "pa": 176,
-    "avg_exit_velo": 89.9,
-    "max_exit_velo": 113.9,
-    "barrel_pct": 10.3,
-    "hard_hit_pct": 40.3,
-    "xwoba": 0.327,
-    "xba": 0.226,
-    "k_pct": 27.3,
-    "bb_pct": 6.0,
-    "sprint_speed": 28.4
-  },
-  {
     "id": 669911,
     "name": "Michael Toglia",
     "team": "COL",
@@ -4438,6 +4423,21 @@
     "k_pct": 39.2,
     "bb_pct": 8.3,
     "sprint_speed": 27.0
+  },
+  {
+    "id": 662139,
+    "name": "Daulton Varsho",
+    "team": "TOR",
+    "pa": 176,
+    "avg_exit_velo": 89.9,
+    "max_exit_velo": 113.9,
+    "barrel_pct": 10.3,
+    "hard_hit_pct": 40.3,
+    "xwoba": 0.327,
+    "xba": 0.226,
+    "k_pct": 27.3,
+    "bb_pct": 6.0,
+    "sprint_speed": 28.4
   },
   {
     "id": 660162,
@@ -4455,21 +4455,6 @@
     "sprint_speed": 26.2
   },
   {
-    "id": 663743,
-    "name": "Nick Fortes",
-    "team": "TB",
-    "pa": 174,
-    "avg_exit_velo": 87.5,
-    "max_exit_velo": 111.3,
-    "barrel_pct": 3.3,
-    "hard_hit_pct": 37.9,
-    "xwoba": 0.27,
-    "xba": 0.215,
-    "k_pct": 19.4,
-    "bb_pct": 5.8,
-    "sprint_speed": 26.8
-  },
-  {
     "id": 701350,
     "name": "Roman Anthony",
     "team": "BOS",
@@ -4485,19 +4470,19 @@
     "sprint_speed": 27.8
   },
   {
-    "id": 695657,
-    "name": "Colson Montgomery",
-    "team": "CWS",
-    "pa": 173,
-    "avg_exit_velo": 89.4,
-    "max_exit_velo": 114.5,
-    "barrel_pct": 8.8,
-    "hard_hit_pct": 44.5,
-    "xwoba": 0.341,
-    "xba": 0.23,
-    "k_pct": 29.2,
-    "bb_pct": 8.8,
-    "sprint_speed": 27.3
+    "id": 663743,
+    "name": "Nick Fortes",
+    "team": "TB",
+    "pa": 174,
+    "avg_exit_velo": 87.5,
+    "max_exit_velo": 111.3,
+    "barrel_pct": 3.3,
+    "hard_hit_pct": 37.9,
+    "xwoba": 0.27,
+    "xba": 0.215,
+    "k_pct": 19.4,
+    "bb_pct": 5.8,
+    "sprint_speed": 26.8
   },
   {
     "id": 682626,
@@ -4515,19 +4500,19 @@
     "sprint_speed": 26.0
   },
   {
-    "id": 664983,
-    "name": "Jake McCarthy",
-    "team": "AZ",
-    "pa": 170,
-    "avg_exit_velo": 84.7,
-    "max_exit_velo": 110.9,
-    "barrel_pct": 4.1,
-    "hard_hit_pct": 27.6,
-    "xwoba": 0.286,
-    "xba": 0.239,
-    "k_pct": 18.0,
-    "bb_pct": 4.5,
-    "sprint_speed": 29.9
+    "id": 695657,
+    "name": "Colson Montgomery",
+    "team": "CWS",
+    "pa": 173,
+    "avg_exit_velo": 89.4,
+    "max_exit_velo": 114.5,
+    "barrel_pct": 8.8,
+    "hard_hit_pct": 44.5,
+    "xwoba": 0.341,
+    "xba": 0.23,
+    "k_pct": 29.2,
+    "bb_pct": 8.8,
+    "sprint_speed": 27.3
   },
   {
     "id": 571771,
@@ -4545,19 +4530,19 @@
     "sprint_speed": 26.9
   },
   {
-    "id": 666181,
-    "name": "Will Benson",
-    "team": "CIN",
-    "pa": 169,
-    "avg_exit_velo": 92.4,
-    "max_exit_velo": 111.4,
-    "barrel_pct": 10.3,
-    "hard_hit_pct": 53.8,
-    "xwoba": 0.342,
-    "xba": 0.257,
-    "k_pct": 26.7,
-    "bb_pct": 6.7,
-    "sprint_speed": 29.3
+    "id": 664983,
+    "name": "Jake McCarthy",
+    "team": "AZ",
+    "pa": 170,
+    "avg_exit_velo": 84.7,
+    "max_exit_velo": 110.9,
+    "barrel_pct": 4.1,
+    "hard_hit_pct": 27.6,
+    "xwoba": 0.286,
+    "xba": 0.239,
+    "k_pct": 18.0,
+    "bb_pct": 4.5,
+    "sprint_speed": 29.9
   },
   {
     "id": 666624,
@@ -4575,6 +4560,21 @@
     "sprint_speed": 28.0
   },
   {
+    "id": 666181,
+    "name": "Will Benson",
+    "team": "CIN",
+    "pa": 169,
+    "avg_exit_velo": 92.4,
+    "max_exit_velo": 111.4,
+    "barrel_pct": 10.3,
+    "hard_hit_pct": 53.8,
+    "xwoba": 0.342,
+    "xba": 0.257,
+    "k_pct": 26.7,
+    "bb_pct": 6.7,
+    "sprint_speed": 29.3
+  },
+  {
     "id": 807799,
     "name": "Masataka Yoshida",
     "team": "BOS",
@@ -4590,21 +4590,6 @@
     "sprint_speed": 26.4
   },
   {
-    "id": 642086,
-    "name": "Dominic Smith",
-    "team": "SF",
-    "pa": 166,
-    "avg_exit_velo": 87.7,
-    "max_exit_velo": 109.7,
-    "barrel_pct": 3.1,
-    "hard_hit_pct": 35.5,
-    "xwoba": 0.306,
-    "xba": 0.252,
-    "k_pct": 18.7,
-    "bb_pct": 6.7,
-    "sprint_speed": 25.7
-  },
-  {
     "id": 657077,
     "name": "Alex Verdugo",
     "team": "ATL",
@@ -4618,6 +4603,21 @@
     "k_pct": 14.6,
     "bb_pct": 6.6,
     "sprint_speed": 26.1
+  },
+  {
+    "id": 642086,
+    "name": "Dominic Smith",
+    "team": "SF",
+    "pa": 166,
+    "avg_exit_velo": 87.7,
+    "max_exit_velo": 109.7,
+    "barrel_pct": 3.1,
+    "hard_hit_pct": 35.5,
+    "xwoba": 0.306,
+    "xba": 0.252,
+    "k_pct": 18.7,
+    "bb_pct": 6.7,
+    "sprint_speed": 25.7
   },
   {
     "id": 672724,
@@ -4740,21 +4740,6 @@
     "sprint_speed": 28.2
   },
   {
-    "id": 807712,
-    "name": "Luke Keaschall",
-    "team": "MIN",
-    "pa": 154,
-    "avg_exit_velo": 86.2,
-    "max_exit_velo": 109.2,
-    "barrel_pct": 3.9,
-    "hard_hit_pct": 31.2,
-    "xwoba": 0.324,
-    "xba": 0.263,
-    "k_pct": 14.0,
-    "bb_pct": 9.2,
-    "sprint_speed": 28.7
-  },
-  {
     "id": 519317,
     "name": "Giancarlo Stanton",
     "team": "NYY",
@@ -4768,36 +4753,6 @@
     "k_pct": 32.8,
     "bb_pct": 10.3,
     "sprint_speed": 23.5
-  },
-  {
-    "id": 656976,
-    "name": "Pavin Smith",
-    "team": "AZ",
-    "pa": 154,
-    "avg_exit_velo": 90.1,
-    "max_exit_velo": 110.9,
-    "barrel_pct": 6.3,
-    "hard_hit_pct": 46.1,
-    "xwoba": 0.319,
-    "xba": 0.215,
-    "k_pct": 31.9,
-    "bb_pct": 14.2,
-    "sprint_speed": 26.3
-  },
-  {
-    "id": 664774,
-    "name": "LaMonte Wade Jr.",
-    "team": "LAA",
-    "pa": 154,
-    "avg_exit_velo": 89.7,
-    "max_exit_velo": 108.5,
-    "barrel_pct": 2.9,
-    "hard_hit_pct": 31.8,
-    "xwoba": 0.281,
-    "xba": 0.205,
-    "k_pct": 24.0,
-    "bb_pct": 11.2,
-    "sprint_speed": 26.0
   },
   {
     "id": 666149,
@@ -4815,19 +4770,49 @@
     "sprint_speed": 29.6
   },
   {
-    "id": 694497,
-    "name": "Evan Carter",
-    "team": "TEX",
-    "pa": 153,
-    "avg_exit_velo": 86.7,
-    "max_exit_velo": 111.1,
-    "barrel_pct": 4.1,
-    "hard_hit_pct": 34.6,
-    "xwoba": 0.308,
-    "xba": 0.241,
-    "k_pct": 18.6,
-    "bb_pct": 8.6,
-    "sprint_speed": 29.0
+    "id": 664774,
+    "name": "LaMonte Wade Jr.",
+    "team": "LAA",
+    "pa": 154,
+    "avg_exit_velo": 89.7,
+    "max_exit_velo": 108.5,
+    "barrel_pct": 2.9,
+    "hard_hit_pct": 31.8,
+    "xwoba": 0.281,
+    "xba": 0.205,
+    "k_pct": 24.0,
+    "bb_pct": 11.2,
+    "sprint_speed": 26.0
+  },
+  {
+    "id": 807712,
+    "name": "Luke Keaschall",
+    "team": "MIN",
+    "pa": 154,
+    "avg_exit_velo": 86.2,
+    "max_exit_velo": 109.2,
+    "barrel_pct": 3.9,
+    "hard_hit_pct": 31.2,
+    "xwoba": 0.324,
+    "xba": 0.263,
+    "k_pct": 14.0,
+    "bb_pct": 9.2,
+    "sprint_speed": 28.7
+  },
+  {
+    "id": 656976,
+    "name": "Pavin Smith",
+    "team": "AZ",
+    "pa": 154,
+    "avg_exit_velo": 90.1,
+    "max_exit_velo": 110.9,
+    "barrel_pct": 6.3,
+    "hard_hit_pct": 46.1,
+    "xwoba": 0.319,
+    "xba": 0.215,
+    "k_pct": 31.9,
+    "bb_pct": 14.2,
+    "sprint_speed": 26.3
   },
   {
     "id": 656180,
@@ -4845,19 +4830,19 @@
     "sprint_speed": 26.6
   },
   {
-    "id": 677649,
-    "name": "Ezequiel Duran",
+    "id": 694497,
+    "name": "Evan Carter",
     "team": "TEX",
-    "pa": 152,
-    "avg_exit_velo": 85.3,
-    "max_exit_velo": 109.1,
-    "barrel_pct": 1.8,
-    "hard_hit_pct": 30.9,
-    "xwoba": 0.247,
-    "xba": 0.214,
-    "k_pct": 25.1,
-    "bb_pct": 3.7,
-    "sprint_speed": 28.8
+    "pa": 153,
+    "avg_exit_velo": 86.7,
+    "max_exit_velo": 111.1,
+    "barrel_pct": 4.1,
+    "hard_hit_pct": 34.6,
+    "xwoba": 0.308,
+    "xba": 0.241,
+    "k_pct": 18.6,
+    "bb_pct": 8.6,
+    "sprint_speed": 29.0
   },
   {
     "id": 680474,
@@ -4873,6 +4858,21 @@
     "k_pct": 16.4,
     "bb_pct": 10.3,
     "sprint_speed": 28.3
+  },
+  {
+    "id": 677649,
+    "name": "Ezequiel Duran",
+    "team": "TEX",
+    "pa": 152,
+    "avg_exit_velo": 85.3,
+    "max_exit_velo": 109.1,
+    "barrel_pct": 1.8,
+    "hard_hit_pct": 30.9,
+    "xwoba": 0.247,
+    "xba": 0.214,
+    "k_pct": 25.1,
+    "bb_pct": 3.7,
+    "sprint_speed": 28.8
   },
   {
     "id": 642708,
@@ -4920,21 +4920,6 @@
     "sprint_speed": 28.8
   },
   {
-    "id": 682641,
-    "name": "Luis Matos",
-    "team": "SF",
-    "pa": 146,
-    "avg_exit_velo": 88.0,
-    "max_exit_velo": 111.6,
-    "barrel_pct": 6.0,
-    "hard_hit_pct": 37.7,
-    "xwoba": 0.274,
-    "xba": 0.219,
-    "k_pct": 14.7,
-    "bb_pct": 6.0,
-    "sprint_speed": 27.4
-  },
-  {
     "id": 671221,
     "name": "Drew Waters",
     "team": "KC",
@@ -4948,6 +4933,21 @@
     "k_pct": 27.4,
     "bb_pct": 5.0,
     "sprint_speed": 27.6
+  },
+  {
+    "id": 682641,
+    "name": "Luis Matos",
+    "team": "SF",
+    "pa": 146,
+    "avg_exit_velo": 88.0,
+    "max_exit_velo": 111.6,
+    "barrel_pct": 6.0,
+    "hard_hit_pct": 37.7,
+    "xwoba": 0.274,
+    "xba": 0.219,
+    "k_pct": 14.7,
+    "bb_pct": 6.0,
+    "sprint_speed": 27.4
   },
   {
     "id": 668942,
@@ -4995,21 +4995,6 @@
     "sprint_speed": 28.4
   },
   {
-    "id": 641584,
-    "name": "Jake Fraley",
-    "team": "ATL",
-    "pa": 142,
-    "avg_exit_velo": 85.2,
-    "max_exit_velo": 108.5,
-    "barrel_pct": 3.2,
-    "hard_hit_pct": 34.5,
-    "xwoba": 0.315,
-    "xba": 0.248,
-    "k_pct": 22.6,
-    "bb_pct": 11.5,
-    "sprint_speed": 28.4
-  },
-  {
     "id": 805373,
     "name": "Nacho Alvarez Jr.",
     "team": "ATL",
@@ -5023,6 +5008,21 @@
     "k_pct": 23.6,
     "bb_pct": 5.8,
     "sprint_speed": 26.8
+  },
+  {
+    "id": 641584,
+    "name": "Jake Fraley",
+    "team": "ATL",
+    "pa": 142,
+    "avg_exit_velo": 85.2,
+    "max_exit_velo": 108.5,
+    "barrel_pct": 3.2,
+    "hard_hit_pct": 34.5,
+    "xwoba": 0.315,
+    "xba": 0.248,
+    "k_pct": 22.6,
+    "bb_pct": 11.5,
+    "sprint_speed": 28.4
   },
   {
     "id": 682668,
@@ -5055,21 +5055,6 @@
     "sprint_speed": 28.2
   },
   {
-    "id": 518595,
-    "name": "Travis d'Arnaud",
-    "team": "LAA",
-    "pa": 140,
-    "avg_exit_velo": 88.2,
-    "max_exit_velo": 106.2,
-    "barrel_pct": 6.9,
-    "hard_hit_pct": 37.9,
-    "xwoba": 0.269,
-    "xba": 0.192,
-    "k_pct": 32.0,
-    "bb_pct": 5.6,
-    "sprint_speed": 26.3
-  },
-  {
     "id": 664238,
     "name": "Dylan Moore",
     "team": "TEX",
@@ -5085,19 +5070,19 @@
     "sprint_speed": 27.7
   },
   {
-    "id": 650968,
-    "name": "Yohel Pozo",
-    "team": "STL",
-    "pa": 139,
-    "avg_exit_velo": 87.7,
-    "max_exit_velo": 109.0,
-    "barrel_pct": 1.8,
-    "hard_hit_pct": 35.3,
-    "xwoba": 0.276,
-    "xba": 0.246,
-    "k_pct": 13.1,
-    "bb_pct": 4.2,
-    "sprint_speed": 24.8
+    "id": 518595,
+    "name": "Travis d'Arnaud",
+    "team": "LAA",
+    "pa": 140,
+    "avg_exit_velo": 88.2,
+    "max_exit_velo": 106.2,
+    "barrel_pct": 6.9,
+    "hard_hit_pct": 37.9,
+    "xwoba": 0.269,
+    "xba": 0.192,
+    "k_pct": 32.0,
+    "bb_pct": 5.6,
+    "sprint_speed": 26.3
   },
   {
     "id": 691777,
@@ -5113,6 +5098,21 @@
     "k_pct": 30.9,
     "bb_pct": 4.5,
     "sprint_speed": 28.2
+  },
+  {
+    "id": 650968,
+    "name": "Yohel Pozo",
+    "team": "STL",
+    "pa": 139,
+    "avg_exit_velo": 87.7,
+    "max_exit_velo": 109.0,
+    "barrel_pct": 1.8,
+    "hard_hit_pct": 35.3,
+    "xwoba": 0.276,
+    "xba": 0.246,
+    "k_pct": 13.1,
+    "bb_pct": 4.2,
+    "sprint_speed": 24.8
   },
   {
     "id": 670541,
@@ -5145,21 +5145,6 @@
     "sprint_speed": 28.1
   },
   {
-    "id": 457759,
-    "name": "Justin Turner",
-    "team": "CHC",
-    "pa": 136,
-    "avg_exit_velo": 88.3,
-    "max_exit_velo": 108.0,
-    "barrel_pct": 2.6,
-    "hard_hit_pct": 30.9,
-    "xwoba": 0.297,
-    "xba": 0.237,
-    "k_pct": 19.2,
-    "bb_pct": 8.8,
-    "sprint_speed": 25.3
-  },
-  {
     "id": 678009,
     "name": "Parker Meadows",
     "team": "DET",
@@ -5173,6 +5158,21 @@
     "k_pct": 26.9,
     "bb_pct": 9.0,
     "sprint_speed": 29.0
+  },
+  {
+    "id": 457759,
+    "name": "Justin Turner",
+    "team": "CHC",
+    "pa": 136,
+    "avg_exit_velo": 88.3,
+    "max_exit_velo": 108.0,
+    "barrel_pct": 2.6,
+    "hard_hit_pct": 30.9,
+    "xwoba": 0.297,
+    "xba": 0.237,
+    "k_pct": 19.2,
+    "bb_pct": 8.8,
+    "sprint_speed": 25.3
   },
   {
     "id": 690987,
@@ -5190,19 +5190,19 @@
     "sprint_speed": 28.2
   },
   {
-    "id": 623993,
-    "name": "Anthony Santander",
-    "team": "TOR",
+    "id": 673490,
+    "name": "Ha-Seong Kim",
+    "team": "ATL",
     "pa": 134,
-    "avg_exit_velo": 89.6,
-    "max_exit_velo": 110.4,
-    "barrel_pct": 2.7,
-    "hard_hit_pct": 41.0,
-    "xwoba": 0.265,
-    "xba": 0.188,
-    "k_pct": 27.8,
-    "bb_pct": 11.0,
-    "sprint_speed": 26.0
+    "avg_exit_velo": 89.7,
+    "max_exit_velo": 108.5,
+    "barrel_pct": 3.7,
+    "hard_hit_pct": 43.3,
+    "xwoba": 0.297,
+    "xba": 0.242,
+    "k_pct": 20.4,
+    "bb_pct": 8.4,
+    "sprint_speed": 27.6
   },
   {
     "id": 683766,
@@ -5220,19 +5220,19 @@
     "sprint_speed": 29.1
   },
   {
-    "id": 673490,
-    "name": "Ha-Seong Kim",
-    "team": "ATL",
+    "id": 623993,
+    "name": "Anthony Santander",
+    "team": "TOR",
     "pa": 134,
-    "avg_exit_velo": 89.7,
-    "max_exit_velo": 108.5,
-    "barrel_pct": 3.7,
-    "hard_hit_pct": 43.3,
-    "xwoba": 0.297,
-    "xba": 0.242,
-    "k_pct": 20.4,
-    "bb_pct": 8.4,
-    "sprint_speed": 27.6
+    "avg_exit_velo": 89.6,
+    "max_exit_velo": 110.4,
+    "barrel_pct": 2.7,
+    "hard_hit_pct": 41.0,
+    "xwoba": 0.265,
+    "xba": 0.188,
+    "k_pct": 27.8,
+    "bb_pct": 11.0,
+    "sprint_speed": 26.0
   },
   {
     "id": 666152,
@@ -5250,21 +5250,6 @@
     "sprint_speed": 29.3
   },
   {
-    "id": 645444,
-    "name": "Jose Herrera",
-    "team": "AZ",
-    "pa": 133,
-    "avg_exit_velo": 83.9,
-    "max_exit_velo": 106.1,
-    "barrel_pct": 0.5,
-    "hard_hit_pct": 22.6,
-    "xwoba": 0.237,
-    "xba": 0.169,
-    "k_pct": 23.0,
-    "bb_pct": 11.3,
-    "sprint_speed": 24.8
-  },
-  {
     "id": 641933,
     "name": "Tyler O'Neill",
     "team": "BAL",
@@ -5280,6 +5265,21 @@
     "sprint_speed": 28.3
   },
   {
+    "id": 645444,
+    "name": "Jose Herrera",
+    "team": "AZ",
+    "pa": 133,
+    "avg_exit_velo": 83.9,
+    "max_exit_velo": 106.1,
+    "barrel_pct": 0.5,
+    "hard_hit_pct": 22.6,
+    "xwoba": 0.237,
+    "xba": 0.169,
+    "k_pct": 23.0,
+    "bb_pct": 11.3,
+    "sprint_speed": 24.8
+  },
+  {
     "id": 805249,
     "name": "Otto Kemp",
     "team": "PHI",
@@ -5293,6 +5293,21 @@
     "k_pct": 31.4,
     "bb_pct": 5.5,
     "sprint_speed": 29.4
+  },
+  {
+    "id": 690022,
+    "name": "Ryan Ritter",
+    "team": "COL",
+    "pa": 131,
+    "avg_exit_velo": 85.2,
+    "max_exit_velo": 108.4,
+    "barrel_pct": 1.0,
+    "hard_hit_pct": 30.5,
+    "xwoba": 0.248,
+    "xba": 0.211,
+    "k_pct": 29.5,
+    "bb_pct": 4.8,
+    "sprint_speed": 29.2
   },
   {
     "id": 670224,
@@ -5325,21 +5340,6 @@
     "sprint_speed": 27.8
   },
   {
-    "id": 690022,
-    "name": "Ryan Ritter",
-    "team": "COL",
-    "pa": 131,
-    "avg_exit_velo": 85.2,
-    "max_exit_velo": 108.4,
-    "barrel_pct": 1.0,
-    "hard_hit_pct": 30.5,
-    "xwoba": 0.248,
-    "xba": 0.211,
-    "k_pct": 29.5,
-    "bb_pct": 4.8,
-    "sprint_speed": 29.2
-  },
-  {
     "id": 608701,
     "name": "Rob Refsnyder",
     "team": "BOS",
@@ -5353,36 +5353,6 @@
     "k_pct": 26.0,
     "bb_pct": 11.6,
     "sprint_speed": 26.7
-  },
-  {
-    "id": 676914,
-    "name": "Davis Schneider",
-    "team": "TOR",
-    "pa": 129,
-    "avg_exit_velo": 90.8,
-    "max_exit_velo": 108.3,
-    "barrel_pct": 7.9,
-    "hard_hit_pct": 41.1,
-    "xwoba": 0.323,
-    "xba": 0.188,
-    "k_pct": 27.5,
-    "bb_pct": 15.9,
-    "sprint_speed": 27.6
-  },
-  {
-    "id": 657136,
-    "name": "Connor Wong",
-    "team": "BOS",
-    "pa": 129,
-    "avg_exit_velo": 85.5,
-    "max_exit_velo": 111.5,
-    "barrel_pct": 2.1,
-    "hard_hit_pct": 31.0,
-    "xwoba": 0.266,
-    "xba": 0.221,
-    "k_pct": 22.3,
-    "bb_pct": 8.5,
-    "sprint_speed": 28.0
   },
   {
     "id": 670156,
@@ -5400,6 +5370,36 @@
     "sprint_speed": 28.5
   },
   {
+    "id": 657136,
+    "name": "Connor Wong",
+    "team": "BOS",
+    "pa": 129,
+    "avg_exit_velo": 85.5,
+    "max_exit_velo": 111.5,
+    "barrel_pct": 2.1,
+    "hard_hit_pct": 31.0,
+    "xwoba": 0.266,
+    "xba": 0.221,
+    "k_pct": 22.3,
+    "bb_pct": 8.5,
+    "sprint_speed": 28.0
+  },
+  {
+    "id": 676914,
+    "name": "Davis Schneider",
+    "team": "TOR",
+    "pa": 129,
+    "avg_exit_velo": 90.8,
+    "max_exit_velo": 108.3,
+    "barrel_pct": 7.9,
+    "hard_hit_pct": 41.1,
+    "xwoba": 0.323,
+    "xba": 0.188,
+    "k_pct": 27.5,
+    "bb_pct": 15.9,
+    "sprint_speed": 27.6
+  },
+  {
     "id": 456781,
     "name": "Donovan Solano",
     "team": "TEX",
@@ -5413,21 +5413,6 @@
     "k_pct": 22.3,
     "bb_pct": 4.5,
     "sprint_speed": 25.0
-  },
-  {
-    "id": 668885,
-    "name": "Austin Martin",
-    "team": "MIN",
-    "pa": 127,
-    "avg_exit_velo": 86.2,
-    "max_exit_velo": 106.8,
-    "barrel_pct": 3.9,
-    "hard_hit_pct": 38.6,
-    "xwoba": 0.345,
-    "xba": 0.279,
-    "k_pct": 17.1,
-    "bb_pct": 12.2,
-    "sprint_speed": 28.3
   },
   {
     "id": 688363,
@@ -5445,19 +5430,19 @@
     "sprint_speed": 26.6
   },
   {
-    "id": 657557,
-    "name": "Paul DeJong",
-    "team": "WSH",
-    "pa": 126,
-    "avg_exit_velo": 88.1,
-    "max_exit_velo": 110.6,
-    "barrel_pct": 6.3,
-    "hard_hit_pct": 39.7,
-    "xwoba": 0.259,
-    "xba": 0.194,
-    "k_pct": 33.7,
-    "bb_pct": 5.3,
-    "sprint_speed": 26.5
+    "id": 668885,
+    "name": "Austin Martin",
+    "team": "MIN",
+    "pa": 127,
+    "avg_exit_velo": 86.2,
+    "max_exit_velo": 106.8,
+    "barrel_pct": 3.9,
+    "hard_hit_pct": 38.6,
+    "xwoba": 0.345,
+    "xba": 0.279,
+    "k_pct": 17.1,
+    "bb_pct": 12.2,
+    "sprint_speed": 28.3
   },
   {
     "id": 664059,
@@ -5475,19 +5460,19 @@
     "sprint_speed": 28.9
   },
   {
-    "id": 623168,
-    "name": "Tyler Heineman",
-    "team": "TOR",
-    "pa": 125,
-    "avg_exit_velo": 84.4,
-    "max_exit_velo": 104.5,
-    "barrel_pct": 2.3,
-    "hard_hit_pct": 22.4,
-    "xwoba": 0.273,
-    "xba": 0.215,
-    "k_pct": 18.1,
-    "bb_pct": 6.8,
-    "sprint_speed": 26.3
+    "id": 657557,
+    "name": "Paul DeJong",
+    "team": "WSH",
+    "pa": 126,
+    "avg_exit_velo": 88.1,
+    "max_exit_velo": 110.6,
+    "barrel_pct": 6.3,
+    "hard_hit_pct": 39.7,
+    "xwoba": 0.259,
+    "xba": 0.194,
+    "k_pct": 33.7,
+    "bb_pct": 5.3,
+    "sprint_speed": 26.5
   },
   {
     "id": 665750,
@@ -5520,19 +5505,19 @@
     "sprint_speed": 27.1
   },
   {
-    "id": 666397,
-    "name": "Edouard Julien",
-    "team": "MIN",
-    "pa": 123,
-    "avg_exit_velo": 89.2,
-    "max_exit_velo": 110.1,
-    "barrel_pct": 7.2,
-    "hard_hit_pct": 42.3,
-    "xwoba": 0.329,
-    "xba": 0.242,
-    "k_pct": 29.3,
-    "bb_pct": 10.6,
-    "sprint_speed": 27.5
+    "id": 623168,
+    "name": "Tyler Heineman",
+    "team": "TOR",
+    "pa": 125,
+    "avg_exit_velo": 84.4,
+    "max_exit_velo": 104.5,
+    "barrel_pct": 2.3,
+    "hard_hit_pct": 22.4,
+    "xwoba": 0.273,
+    "xba": 0.215,
+    "k_pct": 18.1,
+    "bb_pct": 6.8,
+    "sprint_speed": 26.3
   },
   {
     "id": 670042,
@@ -5548,6 +5533,21 @@
     "k_pct": 29.5,
     "bb_pct": 8.5,
     "sprint_speed": 28.7
+  },
+  {
+    "id": 666397,
+    "name": "Edouard Julien",
+    "team": "MIN",
+    "pa": 123,
+    "avg_exit_velo": 89.2,
+    "max_exit_velo": 110.1,
+    "barrel_pct": 7.2,
+    "hard_hit_pct": 42.3,
+    "xwoba": 0.329,
+    "xba": 0.242,
+    "k_pct": 29.3,
+    "bb_pct": 10.6,
+    "sprint_speed": 27.5
   },
   {
     "id": 669236,
@@ -5655,21 +5655,6 @@
     "sprint_speed": 25.8
   },
   {
-    "id": 642136,
-    "name": "Matt Thaiss",
-    "team": "TB",
-    "pa": 112,
-    "avg_exit_velo": 88.9,
-    "max_exit_velo": 109.9,
-    "barrel_pct": 2.6,
-    "hard_hit_pct": 42.9,
-    "xwoba": 0.294,
-    "xba": 0.197,
-    "k_pct": 24.2,
-    "bb_pct": 15.3,
-    "sprint_speed": 25.2
-  },
-  {
     "id": 677008,
     "name": "Heston Kjerstad",
     "team": "BAL",
@@ -5685,19 +5670,19 @@
     "sprint_speed": 27.7
   },
   {
-    "id": 670231,
-    "name": "John Rave",
-    "team": "KC",
-    "pa": 110,
-    "avg_exit_velo": 88.3,
-    "max_exit_velo": 109.5,
-    "barrel_pct": 3.4,
-    "hard_hit_pct": 40.0,
-    "xwoba": 0.302,
-    "xba": 0.228,
-    "k_pct": 26.3,
-    "bb_pct": 10.3,
-    "sprint_speed": 28.9
+    "id": 642136,
+    "name": "Matt Thaiss",
+    "team": "TB",
+    "pa": 112,
+    "avg_exit_velo": 88.9,
+    "max_exit_velo": 109.9,
+    "barrel_pct": 2.6,
+    "hard_hit_pct": 42.9,
+    "xwoba": 0.294,
+    "xba": 0.197,
+    "k_pct": 24.2,
+    "bb_pct": 15.3,
+    "sprint_speed": 25.2
   },
   {
     "id": 808975,
@@ -5713,6 +5698,21 @@
     "k_pct": 30.6,
     "bb_pct": 4.1,
     "sprint_speed": 28.7
+  },
+  {
+    "id": 670231,
+    "name": "John Rave",
+    "team": "KC",
+    "pa": 110,
+    "avg_exit_velo": 88.3,
+    "max_exit_velo": 109.5,
+    "barrel_pct": 3.4,
+    "hard_hit_pct": 40.0,
+    "xwoba": 0.302,
+    "xba": 0.228,
+    "k_pct": 26.3,
+    "bb_pct": 10.3,
+    "sprint_speed": 28.9
   },
   {
     "id": 624512,
@@ -5760,21 +5760,6 @@
     "sprint_speed": 30.1
   },
   {
-    "id": 695681,
-    "name": "Christian Moore",
-    "team": "LAA",
-    "pa": 102,
-    "avg_exit_velo": 88.9,
-    "max_exit_velo": 112.5,
-    "barrel_pct": 3.8,
-    "hard_hit_pct": 36.3,
-    "xwoba": 0.282,
-    "xba": 0.203,
-    "k_pct": 33.7,
-    "bb_pct": 10.3,
-    "sprint_speed": 28.4
-  },
-  {
     "id": 702176,
     "name": "Alan Roden",
     "team": "MIN",
@@ -5788,21 +5773,6 @@
     "k_pct": 24.2,
     "bb_pct": 5.2,
     "sprint_speed": 27.8
-  },
-  {
-    "id": 695238,
-    "name": "Will Wagner",
-    "team": "SD",
-    "pa": 102,
-    "avg_exit_velo": 86.8,
-    "max_exit_velo": 109.0,
-    "barrel_pct": 1.3,
-    "hard_hit_pct": 41.2,
-    "xwoba": 0.318,
-    "xba": 0.266,
-    "k_pct": 18.8,
-    "bb_pct": 11.4,
-    "sprint_speed": 26.9
   },
   {
     "id": 545121,
@@ -5820,6 +5790,36 @@
     "sprint_speed": 27.4
   },
   {
+    "id": 695238,
+    "name": "Will Wagner",
+    "team": "SD",
+    "pa": 102,
+    "avg_exit_velo": 86.8,
+    "max_exit_velo": 109.0,
+    "barrel_pct": 1.3,
+    "hard_hit_pct": 41.2,
+    "xwoba": 0.318,
+    "xba": 0.266,
+    "k_pct": 18.8,
+    "bb_pct": 11.4,
+    "sprint_speed": 26.9
+  },
+  {
+    "id": 695681,
+    "name": "Christian Moore",
+    "team": "LAA",
+    "pa": 102,
+    "avg_exit_velo": 88.9,
+    "max_exit_velo": 112.5,
+    "barrel_pct": 3.8,
+    "hard_hit_pct": 36.3,
+    "xwoba": 0.282,
+    "xba": 0.203,
+    "k_pct": 33.7,
+    "bb_pct": 10.3,
+    "sprint_speed": 28.4
+  },
+  {
     "id": 687952,
     "name": "Christian Encarnacion-Strand",
     "team": "CIN",
@@ -5832,21 +5832,6 @@
     "xba": 0.204,
     "k_pct": 23.4,
     "bb_pct": 2.2,
-    "sprint_speed": 27.5
-  },
-  {
-    "id": 691720,
-    "name": "Kyle Karros",
-    "team": "COL",
-    "pa": 98,
-    "avg_exit_velo": 87.9,
-    "max_exit_velo": 107.5,
-    "barrel_pct": 0.6,
-    "hard_hit_pct": 33.7,
-    "xwoba": 0.258,
-    "xba": 0.206,
-    "k_pct": 26.3,
-    "bb_pct": 9.6,
     "sprint_speed": 27.5
   },
   {
@@ -5865,19 +5850,34 @@
     "sprint_speed": 28.0
   },
   {
-    "id": 663330,
-    "name": "Jahmai Jones",
-    "team": "DET",
+    "id": 691720,
+    "name": "Kyle Karros",
+    "team": "COL",
+    "pa": 98,
+    "avg_exit_velo": 87.9,
+    "max_exit_velo": 107.5,
+    "barrel_pct": 0.6,
+    "hard_hit_pct": 33.7,
+    "xwoba": 0.258,
+    "xba": 0.206,
+    "k_pct": 26.3,
+    "bb_pct": 9.6,
+    "sprint_speed": 27.5
+  },
+  {
+    "id": 678877,
+    "name": "Jhonkensy Noel",
+    "team": "CLE",
     "pa": 97,
-    "avg_exit_velo": 91.5,
-    "max_exit_velo": 110.8,
-    "barrel_pct": 8.7,
-    "hard_hit_pct": 53.6,
-    "xwoba": 0.399,
-    "xba": 0.291,
-    "k_pct": 21.4,
-    "bb_pct": 13.0,
-    "sprint_speed": 28.1
+    "avg_exit_velo": 90.3,
+    "max_exit_velo": 117.2,
+    "barrel_pct": 3.9,
+    "hard_hit_pct": 41.2,
+    "xwoba": 0.202,
+    "xba": 0.161,
+    "k_pct": 35.3,
+    "bb_pct": 2.6,
+    "sprint_speed": 27.1
   },
   {
     "id": 683227,
@@ -5895,19 +5895,19 @@
     "sprint_speed": 27.5
   },
   {
-    "id": 678877,
-    "name": "Jhonkensy Noel",
-    "team": "CLE",
+    "id": 663330,
+    "name": "Jahmai Jones",
+    "team": "DET",
     "pa": 97,
-    "avg_exit_velo": 90.3,
-    "max_exit_velo": 117.2,
-    "barrel_pct": 3.9,
-    "hard_hit_pct": 41.2,
-    "xwoba": 0.202,
-    "xba": 0.161,
-    "k_pct": 35.3,
-    "bb_pct": 2.6,
-    "sprint_speed": 27.1
+    "avg_exit_velo": 91.5,
+    "max_exit_velo": 110.8,
+    "barrel_pct": 8.7,
+    "hard_hit_pct": 53.6,
+    "xwoba": 0.399,
+    "xba": 0.291,
+    "k_pct": 21.4,
+    "bb_pct": 13.0,
+    "sprint_speed": 28.1
   },
   {
     "id": 656896,
@@ -6000,6 +6000,21 @@
     "sprint_speed": 27.9
   },
   {
+    "id": 518934,
+    "name": "DJ LeMahieu",
+    "team": "NYY",
+    "pa": 93,
+    "avg_exit_velo": 91.7,
+    "max_exit_velo": 107.9,
+    "barrel_pct": 2.8,
+    "hard_hit_pct": 51.6,
+    "xwoba": 0.295,
+    "xba": 0.245,
+    "k_pct": 24.6,
+    "bb_pct": 9.9,
+    "sprint_speed": 25.6
+  },
+  {
     "id": 641943,
     "name": "Joshua Palacios",
     "team": "CWS",
@@ -6015,19 +6030,19 @@
     "sprint_speed": 26.8
   },
   {
-    "id": 518934,
-    "name": "DJ LeMahieu",
-    "team": "NYY",
-    "pa": 93,
-    "avg_exit_velo": 91.7,
-    "max_exit_velo": 107.9,
-    "barrel_pct": 2.8,
-    "hard_hit_pct": 51.6,
-    "xwoba": 0.295,
-    "xba": 0.245,
-    "k_pct": 24.6,
-    "bb_pct": 9.9,
-    "sprint_speed": 25.6
+    "id": 666163,
+    "name": "Ben Rortvedt",
+    "team": "LAD",
+    "pa": 92,
+    "avg_exit_velo": 81.2,
+    "max_exit_velo": 103.9,
+    "barrel_pct": 2.3,
+    "hard_hit_pct": 19.6,
+    "xwoba": 0.24,
+    "xba": 0.185,
+    "k_pct": 18.8,
+    "bb_pct": 8.0,
+    "sprint_speed": 25.8
   },
   {
     "id": 621028,
@@ -6060,21 +6075,6 @@
     "sprint_speed": 26.4
   },
   {
-    "id": 666163,
-    "name": "Ben Rortvedt",
-    "team": "LAD",
-    "pa": 92,
-    "avg_exit_velo": 81.2,
-    "max_exit_velo": 103.9,
-    "barrel_pct": 2.3,
-    "hard_hit_pct": 19.6,
-    "xwoba": 0.24,
-    "xba": 0.185,
-    "k_pct": 18.8,
-    "bb_pct": 8.0,
-    "sprint_speed": 25.8
-  },
-  {
     "id": 592192,
     "name": "Mark Canha",
     "team": "KC",
@@ -6105,21 +6105,6 @@
     "sprint_speed": 26.3
   },
   {
-    "id": 672016,
-    "name": "Denzel Clarke",
-    "team": "ATH",
-    "pa": 89,
-    "avg_exit_velo": 90.0,
-    "max_exit_velo": 113.4,
-    "barrel_pct": 3.8,
-    "hard_hit_pct": 42.7,
-    "xwoba": 0.25,
-    "xba": 0.2,
-    "k_pct": 38.4,
-    "bb_pct": 3.8,
-    "sprint_speed": 29.5
-  },
-  {
     "id": 691182,
     "name": "Adael Amador",
     "team": "COL",
@@ -6133,6 +6118,21 @@
     "k_pct": 21.1,
     "bb_pct": 8.6,
     "sprint_speed": 26.5
+  },
+  {
+    "id": 672016,
+    "name": "Denzel Clarke",
+    "team": "ATH",
+    "pa": 89,
+    "avg_exit_velo": 90.0,
+    "max_exit_velo": 113.4,
+    "barrel_pct": 3.8,
+    "hard_hit_pct": 42.7,
+    "xwoba": 0.25,
+    "xba": 0.2,
+    "k_pct": 38.4,
+    "bb_pct": 3.8,
+    "sprint_speed": 29.5
   },
   {
     "id": 656537,
@@ -6165,6 +6165,21 @@
     "sprint_speed": 26.6
   },
   {
+    "id": 692216,
+    "name": "CJ Kayfus",
+    "team": "CLE",
+    "pa": 87,
+    "avg_exit_velo": 88.7,
+    "max_exit_velo": 109.8,
+    "barrel_pct": 5.8,
+    "hard_hit_pct": 36.8,
+    "xwoba": 0.322,
+    "xba": 0.242,
+    "k_pct": 26.2,
+    "bb_pct": 8.3,
+    "sprint_speed": 27.6
+  },
+  {
     "id": 668670,
     "name": "Jake Rogers",
     "team": "DET",
@@ -6193,21 +6208,6 @@
     "k_pct": 30.1,
     "bb_pct": 5.9,
     "sprint_speed": 27.5
-  },
-  {
-    "id": 692216,
-    "name": "CJ Kayfus",
-    "team": "CLE",
-    "pa": 87,
-    "avg_exit_velo": 88.7,
-    "max_exit_velo": 109.8,
-    "barrel_pct": 5.8,
-    "hard_hit_pct": 36.8,
-    "xwoba": 0.322,
-    "xba": 0.242,
-    "k_pct": 26.2,
-    "bb_pct": 8.3,
-    "sprint_speed": 27.6
   },
   {
     "id": 687859,
@@ -6240,21 +6240,6 @@
     "sprint_speed": 27.7
   },
   {
-    "id": 665828,
-    "name": "Oswaldo Cabrera",
-    "team": "NYY",
-    "pa": 84,
-    "avg_exit_velo": 89.1,
-    "max_exit_velo": 107.5,
-    "barrel_pct": 0.0,
-    "hard_hit_pct": 34.5,
-    "xwoba": 0.284,
-    "xba": 0.244,
-    "k_pct": 20.5,
-    "bb_pct": 9.0,
-    "sprint_speed": 26.6
-  },
-  {
     "id": 605361,
     "name": "Nick Martini",
     "team": "COL",
@@ -6268,6 +6253,21 @@
     "k_pct": 16.2,
     "bb_pct": 8.1,
     "sprint_speed": 27.4
+  },
+  {
+    "id": 665828,
+    "name": "Oswaldo Cabrera",
+    "team": "NYY",
+    "pa": 84,
+    "avg_exit_velo": 89.1,
+    "max_exit_velo": 107.5,
+    "barrel_pct": 0.0,
+    "hard_hit_pct": 34.5,
+    "xwoba": 0.284,
+    "xba": 0.244,
+    "k_pct": 20.5,
+    "bb_pct": 9.0,
+    "sprint_speed": 26.6
   },
   {
     "id": 657041,
@@ -6300,21 +6300,6 @@
     "sprint_speed": 28.1
   },
   {
-    "id": 680737,
-    "name": "Michael Helman",
-    "team": "TEX",
-    "pa": 81,
-    "avg_exit_velo": 82.7,
-    "max_exit_velo": 106.6,
-    "barrel_pct": 6.4,
-    "hard_hit_pct": 24.7,
-    "xwoba": 0.254,
-    "xba": 0.184,
-    "k_pct": 19.1,
-    "bb_pct": 6.4,
-    "sprint_speed": 29.4
-  },
-  {
     "id": 687551,
     "name": "Drew Gilbert",
     "team": "SF",
@@ -6328,6 +6313,21 @@
     "k_pct": 18.3,
     "bb_pct": 6.4,
     "sprint_speed": 27.7
+  },
+  {
+    "id": 680737,
+    "name": "Michael Helman",
+    "team": "TEX",
+    "pa": 81,
+    "avg_exit_velo": 82.7,
+    "max_exit_velo": 106.6,
+    "barrel_pct": 6.4,
+    "hard_hit_pct": 24.7,
+    "xwoba": 0.254,
+    "xba": 0.184,
+    "k_pct": 19.1,
+    "bb_pct": 6.4,
+    "sprint_speed": 29.4
   },
   {
     "id": 642180,
@@ -6390,21 +6390,6 @@
     "sprint_speed": 25.7
   },
   {
-    "id": 542932,
-    "name": "Jon Berti",
-    "team": "CHC",
-    "pa": 78,
-    "avg_exit_velo": 87.5,
-    "max_exit_velo": 112.1,
-    "barrel_pct": 1.9,
-    "hard_hit_pct": 37.2,
-    "xwoba": 0.28,
-    "xba": 0.253,
-    "k_pct": 20.6,
-    "bb_pct": 4.7,
-    "sprint_speed": 28.3
-  },
-  {
     "id": 642215,
     "name": "Weston Wilson",
     "team": "PHI",
@@ -6418,6 +6403,21 @@
     "k_pct": 27.2,
     "bb_pct": 9.6,
     "sprint_speed": 28.1
+  },
+  {
+    "id": 542932,
+    "name": "Jon Berti",
+    "team": "CHC",
+    "pa": 78,
+    "avg_exit_velo": 87.5,
+    "max_exit_velo": 112.1,
+    "barrel_pct": 1.9,
+    "hard_hit_pct": 37.2,
+    "xwoba": 0.28,
+    "xba": 0.253,
+    "k_pct": 20.6,
+    "bb_pct": 4.7,
+    "sprint_speed": 28.3
   },
   {
     "id": 681508,
@@ -6495,66 +6495,6 @@
     "sprint_speed": 26.6
   },
   {
-    "id": 680862,
-    "name": "Willie MacIver",
-    "team": "ATH",
-    "pa": 75,
-    "avg_exit_velo": 88.8,
-    "max_exit_velo": 108.7,
-    "barrel_pct": 2.7,
-    "hard_hit_pct": 37.3,
-    "xwoba": 0.256,
-    "xba": 0.2,
-    "k_pct": 24.3,
-    "bb_pct": 6.3,
-    "sprint_speed": 27.5
-  },
-  {
-    "id": 690924,
-    "name": "Braxton Fulford",
-    "team": "COL",
-    "pa": 75,
-    "avg_exit_velo": 87.3,
-    "max_exit_velo": 112.7,
-    "barrel_pct": 3.3,
-    "hard_hit_pct": 38.7,
-    "xwoba": 0.262,
-    "xba": 0.198,
-    "k_pct": 30.0,
-    "bb_pct": 5.8,
-    "sprint_speed": 29.1
-  },
-  {
-    "id": 665839,
-    "name": "Enmanuel Valdez",
-    "team": "PIT",
-    "pa": 75,
-    "avg_exit_velo": 89.8,
-    "max_exit_velo": 108.5,
-    "barrel_pct": 5.9,
-    "hard_hit_pct": 42.7,
-    "xwoba": 0.327,
-    "xba": 0.254,
-    "k_pct": 15.7,
-    "bb_pct": 10.8,
-    "sprint_speed": 26.1
-  },
-  {
-    "id": 687515,
-    "name": "Colby Thomas",
-    "team": "ATH",
-    "pa": 75,
-    "avg_exit_velo": 92.2,
-    "max_exit_velo": 115.5,
-    "barrel_pct": 7.6,
-    "hard_hit_pct": 49.3,
-    "xwoba": 0.278,
-    "xba": 0.203,
-    "k_pct": 37.1,
-    "bb_pct": 5.3,
-    "sprint_speed": 28.6
-  },
-  {
     "id": 676801,
     "name": "Chas McCormick",
     "team": "HOU",
@@ -6585,6 +6525,36 @@
     "sprint_speed": 25.9
   },
   {
+    "id": 680862,
+    "name": "Willie MacIver",
+    "team": "ATH",
+    "pa": 75,
+    "avg_exit_velo": 88.8,
+    "max_exit_velo": 108.7,
+    "barrel_pct": 2.7,
+    "hard_hit_pct": 37.3,
+    "xwoba": 0.256,
+    "xba": 0.2,
+    "k_pct": 24.3,
+    "bb_pct": 6.3,
+    "sprint_speed": 27.5
+  },
+  {
+    "id": 665839,
+    "name": "Enmanuel Valdez",
+    "team": "PIT",
+    "pa": 75,
+    "avg_exit_velo": 89.8,
+    "max_exit_velo": 108.5,
+    "barrel_pct": 5.9,
+    "hard_hit_pct": 42.7,
+    "xwoba": 0.327,
+    "xba": 0.254,
+    "k_pct": 15.7,
+    "bb_pct": 10.8,
+    "sprint_speed": 26.1
+  },
+  {
     "id": 687637,
     "name": "Dylan Beavers",
     "team": "BAL",
@@ -6600,19 +6570,34 @@
     "sprint_speed": 28.9
   },
   {
-    "id": 669234,
-    "name": "Justyn-Henry Malloy",
-    "team": "DET",
-    "pa": 74,
-    "avg_exit_velo": 86.9,
-    "max_exit_velo": 111.7,
-    "barrel_pct": 2.4,
-    "hard_hit_pct": 31.1,
-    "xwoba": 0.295,
-    "xba": 0.201,
-    "k_pct": 25.8,
-    "bb_pct": 15.6,
-    "sprint_speed": 26.7
+    "id": 687515,
+    "name": "Colby Thomas",
+    "team": "ATH",
+    "pa": 75,
+    "avg_exit_velo": 92.2,
+    "max_exit_velo": 115.5,
+    "barrel_pct": 7.6,
+    "hard_hit_pct": 49.3,
+    "xwoba": 0.278,
+    "xba": 0.203,
+    "k_pct": 37.1,
+    "bb_pct": 5.3,
+    "sprint_speed": 28.6
+  },
+  {
+    "id": 690924,
+    "name": "Braxton Fulford",
+    "team": "COL",
+    "pa": 75,
+    "avg_exit_velo": 87.3,
+    "max_exit_velo": 112.7,
+    "barrel_pct": 3.3,
+    "hard_hit_pct": 38.7,
+    "xwoba": 0.262,
+    "xba": 0.198,
+    "k_pct": 30.0,
+    "bb_pct": 5.8,
+    "sprint_speed": 29.1
   },
   {
     "id": 681146,
@@ -6628,6 +6613,21 @@
     "k_pct": 31.2,
     "bb_pct": 8.8,
     "sprint_speed": 26.8
+  },
+  {
+    "id": 669234,
+    "name": "Justyn-Henry Malloy",
+    "team": "DET",
+    "pa": 74,
+    "avg_exit_velo": 86.9,
+    "max_exit_velo": 111.7,
+    "barrel_pct": 2.4,
+    "hard_hit_pct": 31.1,
+    "xwoba": 0.295,
+    "xba": 0.201,
+    "k_pct": 25.8,
+    "bb_pct": 15.6,
+    "sprint_speed": 26.7
   },
   {
     "id": 682729,
@@ -6660,34 +6660,19 @@
     "sprint_speed": 24.4
   },
   {
-    "id": 621035,
-    "name": "Chris Taylor",
-    "team": "LAA",
+    "id": 641555,
+    "name": "J.C. Escarra",
+    "team": "NYY",
     "pa": 72,
-    "avg_exit_velo": 85.9,
-    "max_exit_velo": 108.8,
-    "barrel_pct": 4.0,
-    "hard_hit_pct": 36.1,
-    "xwoba": 0.27,
-    "xba": 0.205,
-    "k_pct": 33.6,
-    "bb_pct": 4.0,
-    "sprint_speed": 27.8
-  },
-  {
-    "id": 686765,
-    "name": "Nick Sogard",
-    "team": "BOS",
-    "pa": 72,
-    "avg_exit_velo": 86.0,
-    "max_exit_velo": 107.7,
-    "barrel_pct": 3.8,
-    "hard_hit_pct": 34.7,
-    "xwoba": 0.302,
-    "xba": 0.251,
-    "k_pct": 22.5,
-    "bb_pct": 4.5,
-    "sprint_speed": 28.0
+    "avg_exit_velo": 90.8,
+    "max_exit_velo": 107.1,
+    "barrel_pct": 4.1,
+    "hard_hit_pct": 43.1,
+    "xwoba": 0.3,
+    "xba": 0.233,
+    "k_pct": 14.3,
+    "bb_pct": 11.2,
+    "sprint_speed": 25.8
   },
   {
     "id": 671213,
@@ -6705,19 +6690,34 @@
     "sprint_speed": 24.4
   },
   {
-    "id": 641555,
-    "name": "J.C. Escarra",
-    "team": "NYY",
+    "id": 686765,
+    "name": "Nick Sogard",
+    "team": "BOS",
     "pa": 72,
-    "avg_exit_velo": 90.8,
-    "max_exit_velo": 107.1,
-    "barrel_pct": 4.1,
-    "hard_hit_pct": 43.1,
-    "xwoba": 0.3,
-    "xba": 0.233,
-    "k_pct": 14.3,
-    "bb_pct": 11.2,
-    "sprint_speed": 25.8
+    "avg_exit_velo": 86.0,
+    "max_exit_velo": 107.7,
+    "barrel_pct": 3.8,
+    "hard_hit_pct": 34.7,
+    "xwoba": 0.302,
+    "xba": 0.251,
+    "k_pct": 22.5,
+    "bb_pct": 4.5,
+    "sprint_speed": 28.0
+  },
+  {
+    "id": 621035,
+    "name": "Chris Taylor",
+    "team": "LAA",
+    "pa": 72,
+    "avg_exit_velo": 85.9,
+    "max_exit_velo": 108.8,
+    "barrel_pct": 4.0,
+    "hard_hit_pct": 36.1,
+    "xwoba": 0.27,
+    "xba": 0.205,
+    "k_pct": 33.6,
+    "bb_pct": 4.0,
+    "sprint_speed": 27.8
   },
   {
     "id": 670223,
@@ -6945,21 +6945,6 @@
     "sprint_speed": 26.2
   },
   {
-    "id": 701305,
-    "name": "Zach Dezenzo",
-    "team": "HOU",
-    "pa": 61,
-    "avg_exit_velo": 89.3,
-    "max_exit_velo": 110.9,
-    "barrel_pct": 9.2,
-    "hard_hit_pct": 41.0,
-    "xwoba": 0.316,
-    "xba": 0.225,
-    "k_pct": 33.9,
-    "bb_pct": 10.1,
-    "sprint_speed": 28.1
-  },
-  {
     "id": 656484,
     "name": "Tristan Gray",
     "team": "TB",
@@ -6973,6 +6958,21 @@
     "k_pct": 22.1,
     "bb_pct": 7.0,
     "sprint_speed": 27.1
+  },
+  {
+    "id": 701305,
+    "name": "Zach Dezenzo",
+    "team": "HOU",
+    "pa": 61,
+    "avg_exit_velo": 89.3,
+    "max_exit_velo": 110.9,
+    "barrel_pct": 9.2,
+    "hard_hit_pct": 41.0,
+    "xwoba": 0.316,
+    "xba": 0.225,
+    "k_pct": 33.9,
+    "bb_pct": 10.1,
+    "sprint_speed": 28.1
   },
   {
     "id": 669369,
@@ -7065,21 +7065,6 @@
     "sprint_speed": 29.2
   },
   {
-    "id": 694377,
-    "name": "Nick Yorke",
-    "team": "PIT",
-    "pa": 54,
-    "avg_exit_velo": 85.6,
-    "max_exit_velo": 113.0,
-    "barrel_pct": 1.4,
-    "hard_hit_pct": 38.9,
-    "xwoba": 0.257,
-    "xba": 0.234,
-    "k_pct": 20.8,
-    "bb_pct": 4.2,
-    "sprint_speed": 28.1
-  },
-  {
     "id": 656577,
     "name": "Alex Jackson",
     "team": "BAL",
@@ -7092,6 +7077,21 @@
     "xba": 0.178,
     "k_pct": 37.0,
     "bb_pct": 5.0,
+    "sprint_speed": 27.6
+  },
+  {
+    "id": 665052,
+    "name": "Griffin Conine",
+    "team": "MIA",
+    "pa": 54,
+    "avg_exit_velo": 90.9,
+    "max_exit_velo": 117.4,
+    "barrel_pct": 9.3,
+    "hard_hit_pct": 48.1,
+    "xwoba": 0.295,
+    "xba": 0.228,
+    "k_pct": 29.1,
+    "bb_pct": 8.1,
     "sprint_speed": 27.6
   },
   {
@@ -7110,6 +7110,21 @@
     "sprint_speed": 27.7
   },
   {
+    "id": 694377,
+    "name": "Nick Yorke",
+    "team": "PIT",
+    "pa": 54,
+    "avg_exit_velo": 85.6,
+    "max_exit_velo": 113.0,
+    "barrel_pct": 1.4,
+    "hard_hit_pct": 38.9,
+    "xwoba": 0.257,
+    "xba": 0.234,
+    "k_pct": 20.8,
+    "bb_pct": 4.2,
+    "sprint_speed": 28.1
+  },
+  {
     "id": 676070,
     "name": "Jacob Amaya",
     "team": "CWS",
@@ -7122,21 +7137,6 @@
     "xba": 0.174,
     "k_pct": 21.9,
     "bb_pct": 4.1,
-    "sprint_speed": 27.6
-  },
-  {
-    "id": 665052,
-    "name": "Griffin Conine",
-    "team": "MIA",
-    "pa": 54,
-    "avg_exit_velo": 90.9,
-    "max_exit_velo": 117.4,
-    "barrel_pct": 9.3,
-    "hard_hit_pct": 48.1,
-    "xwoba": 0.295,
-    "xba": 0.228,
-    "k_pct": 29.1,
-    "bb_pct": 8.1,
     "sprint_speed": 27.6
   },
   {
@@ -7230,21 +7230,6 @@
     "sprint_speed": 27.1
   },
   {
-    "id": 608385,
-    "name": "Jesse Winker",
-    "team": "NYM",
-    "pa": 51,
-    "avg_exit_velo": 89.5,
-    "max_exit_velo": 109.3,
-    "barrel_pct": 4.9,
-    "hard_hit_pct": 45.1,
-    "xwoba": 0.281,
-    "xba": 0.207,
-    "k_pct": 25.9,
-    "bb_pct": 11.1,
-    "sprint_speed": 25.8
-  },
-  {
     "id": 641658,
     "name": "Garrett Hampson",
     "team": "STL",
@@ -7260,19 +7245,19 @@
     "sprint_speed": 28.9
   },
   {
-    "id": 690976,
-    "name": "Alex Freeland",
-    "team": "LAD",
-    "pa": 50,
-    "avg_exit_velo": 90.7,
-    "max_exit_velo": 107.2,
-    "barrel_pct": 4.1,
-    "hard_hit_pct": 38.0,
-    "xwoba": 0.26,
-    "xba": 0.171,
-    "k_pct": 36.1,
-    "bb_pct": 11.3,
-    "sprint_speed": 26.2
+    "id": 608385,
+    "name": "Jesse Winker",
+    "team": "NYM",
+    "pa": 51,
+    "avg_exit_velo": 89.5,
+    "max_exit_velo": 109.3,
+    "barrel_pct": 4.9,
+    "hard_hit_pct": 45.1,
+    "xwoba": 0.281,
+    "xba": 0.207,
+    "k_pct": 25.9,
+    "bb_pct": 11.1,
+    "sprint_speed": 25.8
   },
   {
     "id": 624415,
@@ -7288,5 +7273,20 @@
     "k_pct": 25.3,
     "bb_pct": 13.3,
     "sprint_speed": 28.1
+  },
+  {
+    "id": 690976,
+    "name": "Alex Freeland",
+    "team": "LAD",
+    "pa": 50,
+    "avg_exit_velo": 90.7,
+    "max_exit_velo": 107.2,
+    "barrel_pct": 4.1,
+    "hard_hit_pct": 38.0,
+    "xwoba": 0.26,
+    "xba": 0.171,
+    "k_pct": 36.1,
+    "bb_pct": 11.3,
+    "sprint_speed": 26.2
   }
 ]
